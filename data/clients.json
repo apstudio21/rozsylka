@@ -4509,5 +4509,2387 @@
       }
     ],
     "message": "Вітаю, Олександре! Вдалого старту в 2027 році 🙌\n\nЯ теж Олександр, веб-розробник і дизайнер. Заходив на filchuk.tilda.ws і помітив пару моментів:\n• у контактах кумедна описка «Ми любимо спілкуватися з нашими послугами», плюс «кваліфікаційни» й «Данні»;\n• технічна адреса .tilda.ws без захисту та з рекламним банером Tilda внизу.\n\nМожу перенести сайт на власний домен без щомісячної оплати (0 грн/міс), усе виправити й підтягнути Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-101",
+    "batch": 3,
+    "name": "VOZIM (Вантажні перевезення)",
+    "niche": "Вантажні перевезення, переїзди та вантажники",
+    "city": "Київ та область",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://vozim.in.ua/",
+    "telegram_primary": "https://t.me/Vozim_in_ua",
+    "telegram_label": "@Vozim_in_ua — VOZIM | Вантажні перевезення",
+    "telegram_phone_fallback": "https://t.me/+380939793000",
+    "phone": "+380 93 979 30 00",
+    "phone_extra": "Пн–Нд, 24/7 (Київ / область)",
+    "rating": "Живий Telegram DM + активний сервіс 24/7",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://vozim.in.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/Vozim_in_ua"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/voziminua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови просто в головному заголовку",
+        "detail": "На першому екрані в одному рядку стоять українська й російська: «Вантажні перевезення Київ — грузоперевозки Киев»."
+      },
+      {
+        "severity": "medium",
+        "title": "Мітка Made on Tilda і щомісячна оплата",
+        "detail": "Унизу відображається підпис конструктора та йде регулярна абонплата, яку можна прибрати повністю (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді VOZIM 🚚✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на vozim.in.ua — сайт зручний, але одразу кидаються в очі пара моментів:\n• просто в головному заголовку змішані мови («Вантажні перевезення Київ — грузоперевозки Киев»);\n• внизу висить підпис Made on Tilda і йде щомісячна оплата за конструктор.\n\nМожу перенести сайт із Tilda так, щоб ви не платили щомісяця (0 грн/міс), навести лад із текстами й підтягнути пошук у Google.\n\nЦікаво обговорити на початку року?"
+  },
+  {
+    "id": "ua-102",
+    "batch": 3,
+    "name": "1-OK (Алюмінієві та пластикові вікна)",
+    "niche": "Алюмінієві та пластикові вікна Rehau, Reynaers",
+    "city": "Київ та область",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://1-ok.com.ua/",
+    "telegram_primary": "https://t.me/denis_1ok",
+    "telegram_label": "@denis_1ok — Денис Явдощенко (продажі)",
+    "telegram_phone_fallback": "https://t.me/+380672346263",
+    "phone": "+380 67 234 62 63",
+    "phone_extra": "Консультація і продажі — Денис Явдощенко",
+    "rating": "Прямий Telegram менеджера/власника",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://1-ok.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/denis_1ok"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/1okcomua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Одруківка просто на першому екрані («АЛЮМИНЕВЫЕ»)",
+        "detail": "У головному великому заголовку пропущена літера «И»: написано «АЛЮМИНЕВЫЕ И ПЛАСТИКОВЫЕ ОКНА»."
+      },
+      {
+        "severity": "high",
+        "title": "11 із 12 фото без описів для Google + немає української версії",
+        "detail": "Зображення не оптимізовані під пошук, внизу стоїть підпис Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення прибирає регулярні платежі (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Денисе! Вдалого початку 2027 року 🪟✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на 1-ok.com.ua і помітив пару моментів, які одразу видно:\n• просто в головному заголовку на першому екрані одруківка — «АЛЮМИНЕВЫЕ» без літери «И»;\n• 11 із 12 фото не налаштовані під Google-пошук, а внизу висить підпис Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), виправити помилки й підтягнути пошук (а за потреби додати українську версію).\n\nАктуально зараз оновити?"
+  },
+  {
+    "id": "ua-103",
+    "batch": 3,
+    "name": "Студія декору Cocktaildecor",
+    "niche": "Оренда фотозон та весільний декор",
+    "city": "Київ",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://cocktaildecor.com.ua/",
+    "telegram_primary": "https://t.me/nata_podol",
+    "telegram_label": "@nata_podol — Наталія Подолянець COCKTAILdecor",
+    "telegram_phone_fallback": "https://t.me/+380969365110",
+    "phone": "+380 96 936 51 10",
+    "phone_extra": "Instagram: @cocktaildecor_event",
+    "rating": "Прямий Telegram власниці студії",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://cocktaildecor.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/nata_podol"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/cocktaildecor_event"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Три помітні одруківки прямо в верхньому меню",
+        "detail": "У пунктах меню написано «Єтно» (замість Етно), «Cender party» (замість Gender party) і «Світлові декорацїї» (дві «ї»)."
+      },
+      {
+        "severity": "high",
+        "title": "Телефон у шапці не клікабельний з мобільного",
+        "detail": "Номер +38 (096) 936-51-10 виведено просто текстом — клієнт із телефону не може натиснути й одразу подзвонити."
+      },
+      {
+        "severity": "medium",
+        "title": "Важка сторінка (385 КБ) + оплата Tilda",
+        "detail": "Унизу мітка Made on Tilda та щомісячні витрати на конструктор."
+      }
+    ],
+    "message": "Вітаю, Наталіє! Вдалого старту в 2027 році 🎈✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на cocktaildecor.com.ua — красиві фотозони, але одразу кинулися в очі кілька прикрих дрібниць:\n• у верхньому меню три одруківки поспіль: «Єтно», «Cender party» та «Світлові декорацїї»;\n• номер телефону в шапці не клікабельний із мобільного.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прибрати всі помилки, зробити зручний клік на дзвінок і підтягнути Google.\n\nЦікаво оновити на початку року?"
+  },
+  {
+    "id": "ua-104",
+    "batch": 3,
+    "name": "СТО DLSAUTOSERVICE",
+    "niche": "Автосервіс, ремонт двигунів, ходової та запчастини",
+    "city": "Запоріжжя (Південне шосе, 64)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "http://dlsautoservice.zp.ua/",
+    "telegram_primary": "https://t.me/DLSavto",
+    "telegram_label": "@DLSavto — Dls Group (ремонт авто)",
+    "telegram_phone_fallback": "https://t.me/+380966401357",
+    "phone": "+380 96 640 13 57",
+    "phone_extra": "+380 93 640 13 57",
+    "rating": "Прямий Telegram сервісу (Запоріжжя)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "http://dlsautoservice.zp.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/DLSavto"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Залишки шаблону Tilda («Block Editor») і відкриття без захисту",
+        "detail": "На сторінці лишився технічний текст конструктора, сайт за замовчуванням відкривається без захищеного з'єднання."
+      },
+      {
+        "severity": "high",
+        "title": "Одруківка в адресі («Південне шоссе») + 35/35 фото без Google",
+        "detail": "Немає головного заголовка для пошуку, жодне з 35 фото не підписане, в адресі написано «шоссе» замість «шосе»."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Внизу висить Made on Tilda та йде регулярна абонплата."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді DLS Auto Service 🔧✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на dlsautoservice.zp.ua і помітив пару моментів:\n• сайт відкривається без захищеного з'єднання, а в тексті лишились технічні сліди шаблону Tilda й одруківка «Південне шоссе»;\n• усі 35 фото не налаштовані під пошук Google і немає головного заголовка.\n\nМожу перенести сайт із Tilda на 0 грн/міс без щомісячної оплати, увімкнути захист, виправити помилки й підсилити Google.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-105",
+    "batch": 3,
+    "name": "Фабрика стильних меблів INSTYLE",
+    "niche": "Виробництво кухонь, гардеробних та прихованих дверей",
+    "city": "Київ / Харків",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://instyle.com.ua/",
+    "telegram_primary": "https://t.me/RomaSydorenko",
+    "telegram_label": "@RomaSydorenko — Roman Sydorenko",
+    "telegram_phone_fallback": "https://t.me/+380673500555",
+    "phone": "+380 67 350 05 55",
+    "phone_extra": "Шоуруми: Київ (пр. Палладіна, 59) / Харків",
+    "rating": "Прямий Telegram із контактів сайту",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://instyle.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/RomaSydorenko"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/instyle.factory"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Англійська шаблонна заглушка Tilda у верхній частині сайту",
+        "detail": "Просто під меню залишився стандартний шаблонний рядок Tilda: «I am ready for a long road flight for working with a week- or months-long projects.»."
+      },
+      {
+        "severity": "high",
+        "title": "Суміш мов у шапці й порожній опис для Google",
+        "detail": "На українському сайті верхнє меню і кнопка форми російською («Контакты», «О нас», «ОТПРАВИТЬ»), а опис для Google взагалі не заповнений."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення знімає регулярні платежі за конструктор (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Романе! Вдалого старту в 2027 році команді INSTYLE 🛋️✨\n\nЯ Олександр, веб-розробник і дизайнер. Дивився instyle.com.ua — круті меблі, але на самому верху сайту помітив прикрий збій:\n• просто під меню висить англійська шаблонна фраза з Tilda («I am ready for a long road flight...»);\n• частина меню й кнопка заявки залишились російською, а опис сайту для Google порожній.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прибрати всі збої й налаштувати пошук.\n\nЦікаво оновити зараз?"
+  },
+  {
+    "id": "ua-106",
+    "batch": 3,
+    "name": "OilCenter (Автомасла та технічні рідини)",
+    "niche": "Інтернет-магазин моторних мастил та автохімії",
+    "city": "Одеса / Україна",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://oilcenter.com.ua/",
+    "telegram_primary": "https://t.me/oilcenter_odessa",
+    "telegram_label": "@oilcenter_odessa — OilCenter Менеджер з продажу",
+    "telegram_phone_fallback": "https://t.me/+380973123231",
+    "phone": "+380 97 312 32 31",
+    "phone_extra": "+380 66 194 54 73",
+    "rating": "Офіційний Telegram-менеджер продажів",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://oilcenter.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/oilcenter_odessa"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Дуже важка головна (877 КБ) + 109/109 фото без Google",
+        "detail": "Сторінка сильно перевантажена для мобільного інтернету, жодне зі 109 зображень не налаштоване під пошук."
+      },
+      {
+        "severity": "high",
+        "title": "Одруківка «Полусинтитичні» + російська назва в Google + 2021 рік",
+        "detail": "У каталозі внизу написано «Полусинтитичні», у Google сайт видається російською при українському інтерфейсі, внизу ще 2021 рік."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата",
+        "detail": "Можна повністю прибрати абонплату за конструктор (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого початку 2027 року команді OilCenter 🛢️✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на oilcenter.com.ua і помітив кілька моментів:\n• внизу в категоріях одруківка «Полусинтитичні», досі 2021 рік, а в Google сайт показується російською при українському тексті;\n• головна дуже важка (понад 870 КБ) і всі 109 фото не оптимізовані під пошук.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити завантаження, виправити помилки й підсилити Google.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-107",
+    "batch": 3,
+    "name": "Інтернет-провайдер «Орбіта»",
+    "niche": "Високошвидкісний GPON-інтернет та налаштування Wi-Fi",
+    "city": "Одеса (Малиновський район)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://orbita.od.ua/",
+    "telegram_primary": "https://t.me/Orbita_od_ua",
+    "telegram_label": "@Orbita_od_ua — ORBITA",
+    "telegram_phone_fallback": "https://t.me/+380634137105",
+    "phone": "+380 63 413 71 05",
+    "phone_extra": "+380 68 413 71 05 / +380 50 415 71 05",
+    "rating": "Офіційний Telegram провайдера (Одеса)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://orbita.od.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/Orbita_od_ua"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/orbita.od.ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Одруківка «Вітділ продажів» просто в контактах",
+        "detail": "У нижньому блоці контактів біля пошти написано «Вітділ продажів» замість «Відділ продажів»."
+      },
+      {
+        "severity": "high",
+        "title": "Російська видача в Google і кнопка «Отправить» на українському сайті",
+        "detail": "У Google сайт показується російською («Орбита — твой районный интернет-провайдер»), у формі висить «Отправить», 32/32 фото без описів."
+      },
+      {
+        "severity": "medium",
+        "title": "Немає головного заголовка для Google + оплата Tilda",
+        "detail": "Унизу мітка Made on Tilda і регулярна абонплата."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді «Орбіта» 🌐✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на orbita.od.ua і помітив пару прикрих речей:\n• просто в блоці контактів внизу одруківка «Вітділ продажів», а у формі заявки кнопка залишилась російською («Отправить»);\n• у Google сайт показується російською, немає головного заголовка й усі 32 фото без описів для пошуку.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прибрати помилки й підтягнути Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-108",
+    "batch": 3,
+    "name": "SelectCar (Прокат авто)",
+    "niche": "Оренда та прокат автомобілів",
+    "city": "Хмельницький",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://selectcar.com.ua/",
+    "telegram_primary": "https://t.me/regular_everyday_normal",
+    "telegram_label": "@regular_everyday_normal — менеджер SelectCar (3 кнопки на сайті)",
+    "telegram_phone_fallback": "https://t.me/+380976928884",
+    "phone": "+380 97 692 88 84",
+    "phone_extra": "Видача авто за 30 хв у Хмельницькому",
+    "rating": "Прямий Telegram із шапки й контактів сайту",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://selectcar.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/regular_everyday_normal"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Одруківка «наш менджер» прямо у формі дзвінка",
+        "detail": "У формі зворотного дзвінка написано «наш менджер зв'яжеться з вами» (пропущено літеру «е») і «зворотній»."
+      },
+      {
+        "severity": "high",
+        "title": "Різні ціни в Google і на сайті (850 vs 800 грн/доба)",
+        "detail": "У пошуку Google вказано «Від 850 грн на добу», а на першому екрані сайту — «від 800 грн /доба»."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата",
+        "detail": "Можна перенести на безкоштовну платформу (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді SelectCar 🚗✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на selectcar.com.ua — лаконічний сайт, але помітив пару дрібниць:\n• у формі зворотного дзвінка одруківка «наш менджер» (без літери «е»);\n• у Google показується ціна «від 850 грн/доба», а на першому екрані — «від 800 грн», плюс внизу висить Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), виправити тексти й підтягнути пошук у Google.\n\nЦікаво оновити зараз?"
+  },
+  {
+    "id": "ua-109",
+    "batch": 3,
+    "name": "«Скупочка» (Антикваріат Одеса)",
+    "niche": "Оцінка та скупка антикваріату, монет, нагород",
+    "city": "Одеса",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://skupochka-antikvar.od.ua/",
+    "telegram_primary": "https://t.me/Antikvar_odessa",
+    "telegram_label": "@Antikvar_odessa — Скупочка (Одеса)",
+    "telegram_phone_fallback": "https://t.me/+380996065935",
+    "phone": "+380 99 606 59 35",
+    "phone_extra": "Instagram: @antikvariat.art",
+    "rating": "Прямий Telegram оцінки антикваріату",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://skupochka-antikvar.od.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/Antikvar_odessa"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/antikvariat.art"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Одруківки «затефонуйте» і «Скупка Антикваріата»",
+        "detail": "У формі дзвінка написано «затефонуйте нам» (пропущено «ле»), а в головному заголовку — «Антикваріата» замість «Антикваріату»."
+      },
+      {
+        "severity": "high",
+        "title": "Російська відповідь форми + застарілий 2022 рік",
+        "detail": "Після відправки вискакує «Данные успешно отправлены. Спасибо!», внизу 2022 рік і 15/16 фото без описів для Google."
+      },
+      {
+        "severity": "medium",
+        "title": "Важка сторінка (339 КБ) і оплата Tilda",
+        "detail": "Перенесення знімає щомісячну оплату (0 грн/міс) і прискорює сайт."
+      }
+    ],
+    "message": "Доброго дня! Вдалого початку 2027 року 🏺✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на skupochka-antikvar.od.ua і помітив кілька помилок, які бачать клієнти:\n• у блоці дзвінка одруківка «затефонуйте нам», а на першому екрані — «Антикваріата»;\n• форма заявки відповідає російською («Данные успешно отправлены»), внизу досі 2022 рік і 15 фото без налаштування під Google.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс) і все виправити.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-110",
+    "batch": 3,
+    "name": "PhotoMonkey (Оренда фотобудок та фотозон)",
+    "niche": "Оренда фотобудок, спінерів 360 та інтерактивних розваг",
+    "city": "Одеса / Київ / Україна",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://photomonkey.com.ua/",
+    "telegram_primary": "https://t.me/mixodua",
+    "telegram_label": "@mixodua — Sem Shevel (PhotoMonkey)",
+    "telegram_phone_fallback": "https://t.me/+380939590578",
+    "phone": "+380 93 959 05 78",
+    "phone_extra": "Одеса · Київ · вся Україна",
+    "rating": "Прямий Telegram із усіх кнопок сайту",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://photomonkey.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/mixodua"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/photomonkey.ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Одруківки просто в меню каталогу («ArtSkethBot», «AudioGest»)",
+        "detail": "У верхньому каталозі пропущені літери в назвах послуг («ArtSkethBot», «AudioGest»), а внизу розірване слово «EventMemor y»."
+      },
+      {
+        "severity": "high",
+        "title": "Латинська «I» замість української «І» в меню",
+        "detail": "У «Вiдеоспiнер 360» та «Iнтерактивнi Iгри» використана англійська літера i — Google гірше знаходить ці послуги."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата",
+        "detail": "Можна перенести на 0 грн/міс без щомісячних платежів."
+      }
+    ],
+    "message": "Вітаю! Вдалого старту в 2027 році команді PhotoMonkey 📸✨\n\nЯ Олександр, веб-розробник і дизайнер. Дивився photomonkey.com.ua — круті інтерактиви, але помітив кілька дрібних помилок на виду:\n• у верхньому каталозі одруківки «ArtSkethBot» і «AudioGest», а внизу розірване слово «EventMemor y»;\n• у назвах («Вiдеоспiнер», «Iнтерактивнi Iгри») стоїть англійська «i», через що Google гірше їх індексує.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс) і все вичистити.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-111",
+    "batch": 3,
+    "name": "KANTO Україна (Акустика та вініл)",
+    "niche": "Активні колонки, сабвуфери та програвачі вінілу",
+    "city": "Київ (вул. Липківського, 16Б)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://kanto.com.ua/",
+    "telegram_primary": "https://t.me/playvinyl_ukraine",
+    "telegram_label": "@playvinyl_ukraine — PLAY VINYL (офіційний менеджер)",
+    "telegram_phone_fallback": "https://t.me/+380733560915",
+    "phone": "+380 73 356 09 15",
+    "phone_extra": "Шоу-рум у Києві, щодня 10:00–19:00",
+    "rating": "Прямий Telegram шоу-руму",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://kanto.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/playvinyl_ukraine"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/kanto_ukraine_"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "У головний заголовок сайту потрапило все меню і технічний коментар",
+        "detail": "Через зламаний коментар у коді («Bing: «У тегу не визначено атрибут ALT». -->») пошуковики бачать у головному заголовку сотні слів із меню замість короткої назви."
+      },
+      {
+        "severity": "medium",
+        "title": "Неперекладений рядок «Payment method» у кошику + оплата Tilda",
+        "detail": "На українському оформленні замовлення лишився англійський заголовок «Payment method», плюс регулярна оплата Tilda."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді KANTO Україна 🔊✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на kanto.com.ua — дуже стильний сайт, але помітив серйозний технічний збій:\n• через помилку в розмітці в головний заголовок для Google затягнуло все меню сайту разом із технічним коментарем про Bing;\n• у кошику залишився неперекладений напис «Payment method».\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прибрати цей збій і підсилити позиції в Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-112",
+    "batch": 3,
+    "name": "UCS (Ультразвукове очищення та аквабластинг)",
+    "niche": "Ультразвукове очищення та аквабластинг авто- і мотодеталей",
+    "city": "Київ (вул. Ф. Кричевського, 19)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://ultrasonic.in.ua/",
+    "telegram_primary": "https://t.me/UltrasonicUCS",
+    "telegram_label": "@UltrasonicUCS — UCS Ультразвук",
+    "telegram_phone_fallback": "https://t.me/+380675763444",
+    "phone": "+380 67 576 34 44",
+    "phone_extra": "+380 95 677 34 44 / +380 63 766 34 44",
+    "rating": "Живий Telegram для фото деталей",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://ultrasonic.in.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/UltrasonicUCS"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/ucs.kiev"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Зламаний рядок коду прямо в блоці адреси внизу сайту",
+        "detail": "У футері перед адресою «Київ, вул. Федора Кричевського, 19» виліз технічний хвіст із графіком і лапками `\">`."
+      },
+      {
+        "severity": "medium",
+        "title": "Мітка Made on Tilda і щомісячна оплата конструктора",
+        "detail": "Внизу висить підпис Tilda та йде регулярна абонплата, яку можна прибрати (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді UCS ⚙️✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на ultrasonic.in.ua — класна подача, але внизу сайту помітив прикрий візуальний збій:\n• прямо в блоці адреси й графіку виліз шматок зламаного тексту з дубльованими годинами та символами `\">`;\n• внизу висить підпис Made on Tilda і ви щомісяця платите за конструктор.\n\nМожу перенести сайт із Tilda на 0 грн/міс, виправити цей баг і зберегти всю швидкість та Google-оптимізацію.\n\nАктуально на початку року?"
+  },
+  {
+    "id": "ua-113",
+    "batch": 3,
+    "name": "DocGlass (Ремонт автоскла у Варшаві)",
+    "niche": "Ремонт сколів, тріщин та заміна лобового скла",
+    "city": "Варшава (Aleja Krakowska 155)",
+    "country": "Польща (UA сервіс)",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://docglass.pl/uk",
+    "telegram_primary": "https://t.me/Doctorcarglass",
+    "telegram_label": "@Doctorcarglass — Roman (DocGlass)",
+    "telegram_phone_fallback": "https://t.me/+48538544308",
+    "phone": "+48 538 544 308",
+    "phone_extra": "+48 732 677 135 (Варшава)",
+    "rating": "Прямий Telegram майстра (український сервіс у Польщі)",
+    "sources": [
+      {
+        "label": "Сайт (UA)",
+        "url": "https://docglass.pl/uk"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/Doctorcarglass"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/doctor_carglass"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Форма запису на українській версії залишилась польською",
+        "detail": "На сторінці /uk форма запису вгорі виводить «Wybierz usługę i datę / Naprawa odpryska / Wysłać»."
+      },
+      {
+        "severity": "high",
+        "title": "Банер cookies міксує польську з російською + латинська «i» в заголовку",
+        "detail": "У тексті cookies написано «usług и analizować», а в головному заголовку «Замiна i ремонт» стоїть англійська літера i."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата",
+        "detail": "Перенесення знімає регулярні платежі (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Романе! Вдалого початку 2027 року у Варшаві 🚘✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на українську версію docglass.pl/uk і помітив пару моментів:\n• форма онлайн-запису на українській сторінці залишилась польською («Wybierz usługę», «Wysłać»);\n• у банері cookies проскочило російське «и» («usług и analizować»), а в головному заголовку — англійська «i».\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), виправити ці помилки й підтягнути Google по Варшаві.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-114",
+    "batch": 3,
+    "name": "Mstyle (Макраме ручної роботи та навчання)",
+    "niche": "Дизайнерські колиски, декор для дому та курси макраме",
+    "city": "Одеса / Україна",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://makramestyle.com.ua/",
+    "telegram_primary": "https://t.me/NastyaMStyle",
+    "telegram_label": "@NastyaMStyle — Настя MStyle",
+    "telegram_phone_fallback": "https://t.me/+380636679523",
+    "phone": "+380 63 667 95 23",
+    "phone_extra": "Instagram: @makramestyle",
+    "rating": "Прямий Telegram майстрині",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://makramestyle.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/NastyaMStyle"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/makramestyle"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Помилки просто у верхньому каталозі («Гобелены», «Весільній декор»)",
+        "detail": "У головному меню категорій слово «Гобелены» залишилось російською, а поруч одруківка «Весільній декор» замість «Весільний»."
+      },
+      {
+        "severity": "high",
+        "title": "Важка сторінка (511 КБ) + усі 29 фото без описів для Google",
+        "detail": "Головна перевантажена для телефонів, жодне зображення не оптимізоване під пошук."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата",
+        "detail": "Можна перенести на безкоштовну платформу (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Настю! Вдалого старту в 2027 році 🧶✨\n\nЯ Олександр, веб-розробник і дизайнер. Дивився makramestyle.com.ua — неймовірні вироби, але помітив пару помітних дрібниць:\n• прямо у верхньому меню каталогу залишилось російське «Гобелены» та одруківка «Весільній декор»;\n• головна досить важка (понад 510 КБ) і всі 29 фото не підписані під пошук Google.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити його, виправити помилки й підсилити Google.\n\nЦікаво оновити на старті року?"
+  },
+  {
+    "id": "ua-115",
+    "batch": 3,
+    "name": "Салон краси Armandal",
+    "niche": "Перукарські та б'юті-послуги",
+    "city": "Україна",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://armandal.in.ua/",
+    "telegram_primary": "https://t.me/ArmandalSalon",
+    "telegram_label": "@ArmandalSalon — Beauty Salon Armandal",
+    "telegram_phone_fallback": "https://t.me/+380730419547",
+    "phone": "+380 73 041 95 47",
+    "phone_extra": "Instagram: @armandalsalon_klaudia",
+    "rating": "Прямий Telegram салону краси",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://armandal.in.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/ArmandalSalon"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/armandalsalon_klaudia"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Головний заголовок сайту для Google — про вакансію замість послуг",
+        "detail": "Як головний заголовок сторінки стоїть фраза «Відправляйте ваше резюме і ми з вами зв'яжемось», а опис у Google взагалі російською («Все виды парикмахерских услуг»)."
+      },
+      {
+        "severity": "high",
+        "title": "Російські слова у формі («Спасибо!», «и Політику») + 17/17 фото без SEO",
+        "detail": "Форма дякує російською, а всі 17 фото не оптимізовані для пошуку."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата",
+        "detail": "Сторінка 332 КБ, регулярна абонплата конструктора."
+      }
+    ],
+    "message": "Вітаю! Вдалого початку 2027 року команді салону Armandal 💇‍♀️✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на armandal.in.ua і помітив пару моментів, які заважають отримувати клієнтів із Google:\n• головним заголовком сторінки для пошуку стоїть рядок про резюме замість послуг салону, а опис у Google російською;\n• у формах залишились російські фрази («Спасибо!», «и Політику») та всі 17 фото без SEO.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс) і все виправити.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-116",
+    "batch": 3,
+    "name": "Юлія Зелінська (Весільний фотограф)",
+    "niche": "Весільна фотозйомка та портфоліо",
+    "city": "Вінниця",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://julia-zelinska.vn.ua/",
+    "telegram_primary": "https://t.me/zelinska_wedding",
+    "telegram_label": "@zelinska_wedding — Julia Zelinska",
+    "telegram_phone_fallback": "https://t.me/+380638838599",
+    "phone": "+380 63 883 85 99",
+    "phone_extra": "Instagram: @zelinska_wedding",
+    "rating": "Прямий Telegram фотографині (Вінниця)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://julia-zelinska.vn.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/zelinska_wedding"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/zelinska_wedding"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Форма бронювання весілля міксує українську з російською",
+        "detail": "На українському сайті під формою стоїть «Я согласен(а) с политикой конфиденциальности» і кнопка «Узнать»."
+      },
+      {
+        "severity": "high",
+        "title": "Дуже важка сторінка (761 КБ) + 59/59 фото без описів для Google",
+        "detail": "Сторінка перевантажена для мобільного, жодне з 59 весільних фото не оптимізоване під пошук."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Можна перенести на безкоштовну платформу (0 грн/міс) без втрати дизайну."
+      }
+    ],
+    "message": "Вітаю, Юліє! Вдалого старту в 2027 році й красивого весільного сезону 📷✨\n\nЯ Олександр, веб-розробник і дизайнер. Дивився julia-zelinska.vn.ua — дуже атмосферні зйомки, але помітив пару моментів:\n• у формі бронювання дати залишились російські рядки («Я согласен(а) с политикой...» та кнопка «Узнать»);\n• головна важкувата для телефонів (понад 760 КБ) і жодне з 59 фото не налаштоване під Google.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити його й виправити всі помилки.\n\nЦікаво оновити?"
+  },
+  {
+    "id": "ua-117",
+    "batch": 3,
+    "name": "ProfiClean (Клінінговий сервіс)",
+    "niche": "Прибирання квартир, будинків, офісів та хімчистка",
+    "city": "Київ (вул. В. Хвойки, 21)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://proficlean.com.ua/",
+    "telegram_primary": "https://t.me/ProfiCleankiev",
+    "telegram_label": "@ProfiCleankiev — ProfiClean Київ",
+    "telegram_phone_fallback": "https://t.me/+380974450589",
+    "phone": "+380 97 445 05 89",
+    "phone_extra": "+380 95 916 22 80",
+    "rating": "Прямий Telegram клінінгу (Київ)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://proficlean.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/ProfiCleankiev"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/proficlean.kiev"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Порожній опис у Google, назва «Proficlean Головна» і 2020 рік",
+        "detail": "У видачі Google не заповнений опис послуг, у заголовку вкладки просто «Proficlean Головна», а внизу ще 2020 рік."
+      },
+      {
+        "severity": "high",
+        "title": "Одруківка «Прибирання территорії» + другий номер не клікабельний",
+        "detail": "У списку послуг внизу зайва літера «р» у слові «территорії», а номер +38 095 916 22 80 не натискається з телефону."
+      },
+      {
+        "severity": "medium",
+        "title": "20/22 фото без SEO + оплата Tilda",
+        "detail": "Немає головного заголовка для пошуку, підпис Made on Tilda."
+      }
+    ],
+    "message": "Доброго дня! Вдалого початку 2027 року команді ProfiClean 🧼✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на proficlean.com.ua і помітив кілька помітних речей:\n• у списку послуг одруківка «Прибирання территорії», другий телефон не клікабельний із мобільного, а внизу досі 2020 рік;\n• для Google взагалі порожній опис, у назві вкладки просто «Proficlean Головна» й 20 фото без SEO.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), виправити помилки й підтягнути пошук.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-118",
+    "batch": 3,
+    "name": "«Щітка» (Клінінг Сервіс)",
+    "niche": "Регулярне, генеральне та післяремонтне прибирання",
+    "city": "Київ та Київська область",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://schitka.com.ua/",
+    "telegram_primary": "https://t.me/schitka_cleaning",
+    "telegram_label": "@schitka_cleaning — Щітка Клінінг Сервіс",
+    "telegram_phone_fallback": "https://t.me/+380975788228",
+    "phone": "+380 97 578 82 28",
+    "phone_extra": "Instagram: @schitka.cleaning",
+    "rating": "Прямий Telegram клінінгу (Київ)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://schitka.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/schitka_cleaning"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/schitka.cleaning"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Чужий домен «Schitka.com» у нижній частині сайту",
+        "detail": "У копірайті внизу вказано «© All Rights Reserved. Schitka.com.» замість вашого домену schitka.com.ua, ще й англійською."
+      },
+      {
+        "severity": "high",
+        "title": "15 із 16 фото без описів для Google",
+        "detail": "Майже всі зображення не налаштовані під пошук, внизу висить мітка Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення повністю прибирає абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді «Щітка» 🧹✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на schitka.com.ua — акуратний сайт, але помітив пару прикрих дрібниць:\n• внизу вказаний неправильний домен «Schitka.com.» (замість schitka.com.ua) і англійський рядок «All Rights Reserved»;\n• 15 із 16 фото не підписані під Google-пошук, плюс висить Made on Tilda і йде щомісячна оплата.\n\nМожу перенести сайт із Tilda на 0 грн/міс, прибрати помилки й підсилити Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-119",
+    "batch": 3,
+    "name": "TooClean (Клінінгова компанія)",
+    "niche": "Прибирання квартир, будинків, офісів і хімчистка",
+    "city": "Київ (вул. Л. Руденко, 6а)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://tooclean.com.ua/",
+    "telegram_primary": "https://t.me/TooCleanKyiv",
+    "telegram_label": "@TooCleanKyiv — TooClean Київ",
+    "telegram_phone_fallback": "https://t.me/+380982585057",
+    "phone": "+380 98 258 50 57",
+    "phone_extra": "Пн–Нд, Київ (Позняки)",
+    "rating": "Прямий Telegram клінінгу (Київ)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://tooclean.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/TooCleanKyiv"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/tooclean.com.ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Застарілий 2021 рік + 23 із 26 фото без описів для Google",
+        "detail": "На сторінці залишилась дата 2021 року, а майже всі зображення не оптимізовані під пошукові запити."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата",
+        "detail": "Регулярні витрати за конструктор можна звести до 0 грн/міс."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді TooClean ✨🧹\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на tooclean.com.ua — сайт добре структурований, але помітив пару моментів:\n• на сторінці досі лишилась дата 2021 року і 23 із 26 фото не налаштовані під пошук Google;\n• внизу висить мітка Made on Tilda і ви щомісяця оплачуєте підписку за конструктор.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), оновити деталі й підтягнути позиції в Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-120",
+    "batch": 3,
+    "name": "Ukrainian Flower School (Школа флористики UFS)",
+    "niche": "Курси комерційної та весільної флористики",
+    "city": "Київ / Львів / Онлайн",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://ukrainianflowerschool.com.ua/",
+    "telegram_primary": "https://t.me/ukrainian_flower_school",
+    "telegram_label": "@ukrainian_flower_school — Ukrainian Flower School (та @lviv_flower_school)",
+    "telegram_phone_fallback": "https://t.me/+380937272681",
+    "phone": "+380 93 727 26 81",
+    "phone_extra": "Додатковий TG менеджера: @lviv_flower_school",
+    "rating": "Два живих Telegram-акаунти школи",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://ukrainianflowerschool.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/ukrainian_flower_school"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/ukrainian_flower_school"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Форми міксують англійську та російську + © 2018 UFS",
+        "detail": "Підказки у формі англійською («Required field», «Wrong. Correct please»), підтвердження російською («Данные успешно отправлены. Спасибо!»), а внизу стоїть 2018 рік."
+      },
+      {
+        "severity": "high",
+        "title": "Важка сторінка (388 КБ) + 26 із 27 фото без SEO",
+        "detail": "Зображення не оптимізовані під Google, внизу мітка Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення прибирає регулярну абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю! Вдалого старту в 2027 році команді Ukrainian Flower School 💐✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на ukrainianflowerschool.com.ua — сильна школа, але помітив пару прикрих речей:\n• форми на сайті міксують англійську («Required field») і російську («Данные успешно отправлены. Спасибо!»), а внизу ще © 2018;\n• 26 із 27 фото не підписані для Google і сторінка важкувата (388 КБ).\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс) і все виправити.\n\nЦікаво оновити?"
+  },
+  {
+    "id": "ua-121",
+    "batch": 3,
+    "name": "Електрик Максим Царенко",
+    "niche": "Послуги електрика та електромонтаж",
+    "city": "Київ",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://carenko.com.ua/ua",
+    "telegram_primary": "https://t.me/Maks0811",
+    "telegram_label": "@Maks0811 — Maksym Carenko",
+    "telegram_phone_fallback": "https://t.me/+380964155329",
+    "phone": "+380 96 415 53 29",
+    "phone_extra": "Пн–Пт 8:00–22:00, Сб–Нд 9:00–20:00",
+    "rating": "Прямий Telegram майстра (Київ)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://carenko.com.ua/ua"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/Maks0811"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Одруківка «Час работи» просто в блоці контактів",
+        "detail": "Унизу біля телефону й графіку написано російсько-український мікс «Час работи» замість «Час роботи»."
+      },
+      {
+        "severity": "high",
+        "title": "Немає головного заголовка для Google + 20/20 фото без SEO",
+        "detail": "Жодне зображення не налаштоване під пошук, внизу висить Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Можна повністю прибрати абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Максиме! Вдалого початку 2027 року ⚡✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на carenko.com.ua/ua і помітив пару моментів, які легко виправити:\n• внизу в контактах одруківка «Час работи» і висить підпис Made on Tilda;\n• на сторінці немає головного заголовка для Google і всі 20 фото не налаштовані під пошук.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прибрати помилки й підтягнути Google по Києву.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-122",
+    "batch": 3,
+    "name": "Барбершоп «ПАПА+СИН»",
+    "niche": "Чоловіча перукарня та барбершоп",
+    "city": "Одеса",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://www.papasyn.ua/",
+    "telegram_primary": "https://t.me/papasynua",
+    "telegram_label": "@papasynua — ПАПА+СИН | Odesa",
+    "telegram_phone_fallback": "https://t.me/+380688803838",
+    "phone": "+380 68 880 38 38",
+    "phone_extra": "+380 96 001 23 23 / +380 68 900 05 05",
+    "rating": "Прямий Telegram барбершопу (Одеса)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://www.papasyn.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/papasynua"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/papasyn.ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Три номери телефонів не клікабельні з мобільного",
+        "detail": "Усі три телефони на сайті виведені звичайним текстом — клієнт не може натиснути й одразу зателефонувати."
+      },
+      {
+        "severity": "high",
+        "title": "Помилки «Ваше імя» та «Імя профілю» у формі + немає головного заголовка",
+        "detail": "Пропущено апострофи в полях форми, немає головного заголовка для Google, внизу мітка Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення повністю прибирає абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю! Вдалого старту в 2027 році команді «ПАПА+СИН» 💈✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на papasyn.ua — крута атмосфера, але помітив пару незручних дрібниць:\n• номери телефонів на сайті не клікабельні з мобільного — доводиться копіювати вручну;\n• у формі пропущені апострофи («Ваше імя», «Імя профілю»), немає головного заголовка для Google і висить Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс) і все виправити.\n\nЦікаво оновити?"
+  },
+  {
+    "id": "ua-123",
+    "batch": 3,
+    "name": "Steel Doors (Вхідні двері від виробника)",
+    "niche": "Виробництво, доставка та монтаж вхідних дверей",
+    "city": "Дніпро / Запоріжжя / Кривий Ріг",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://steel-doors.com.ua/ua",
+    "telegram_primary": "https://t.me/steeldoors_com_ua",
+    "telegram_label": "@steeldoors_com_ua — Двері | Вхідні | Міжкімнатні",
+    "telegram_phone_fallback": "https://t.me/+380675209239",
+    "phone": "+380 67 520 92 39",
+    "phone_extra": "+380 68 791 03 72",
+    "rating": "Прямий Telegram відділу продажів",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://steel-doors.com.ua/ua"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/steeldoors_com_ua"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/steel_doors_dnepr"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Російські пункти меню («Примеры», «Контакты») на українській версії",
+        "detail": "На мобільному меню сторінки /ua залишились російські слова, а в заголовку вкладки вказано чужий домен steeldoors.com.ua (без дефісу)."
+      },
+      {
+        "severity": "high",
+        "title": "Порожній опис для Google + 9/9 фото без SEO",
+        "detail": "Для пошуку не заповнений опис послуг і жодне зображення не оптимізоване."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата",
+        "detail": "Перенесення знімає регулярні платежі за конструктор (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого початку 2027 року команді Steel Doors 🚪✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на steel-doors.com.ua/ua і помітив пару моментів:\n• на українській сторінці в меню проскакують російські «Примеры» і «Контакты», а в заголовку сайту написано домен без дефісу (steeldoors.com.ua);\n• опис для Google взагалі порожній і всі 9 фото без оптимізації під пошук.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс) і все навести до ладу.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-124",
+    "batch": 3,
+    "name": "Валентина Соловйова (Психолог і арт-терапевт)",
+    "niche": "Індивідуальні та сімейні консультації психолога",
+    "city": "Одеса / Онлайн",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://soloviova.com.ua/ua",
+    "telegram_primary": "https://t.me/solovalen",
+    "telegram_label": "@solovalen — Валентина Соловйова",
+    "telegram_phone_fallback": "https://t.me/+380639567897",
+    "phone": "+380 63 956 78 97",
+    "phone_extra": "Одеса + онлайн-консультації",
+    "rating": "Прямий Telegram психологині",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://soloviova.com.ua/ua"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/solovalen"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Помилки в контактах («написав у мессенджери») і © 2021 рік",
+        "detail": "У блоці запису написано «написав у мессенджери» замість «написавши в месенджери», а внизу досі 2021 рік."
+      },
+      {
+        "severity": "high",
+        "title": "44 із 46 фото без описів для Google",
+        "detail": "Майже всі зображення не налаштовані під пошук, внизу мітка Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення повністю знімає абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Валентино! Вдалого старту в 2027 році 🌿✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на soloviova.com.ua/ua — дуже теплий і приємний сайт, але помітив пару дрібниць:\n• внизу в записі фраза з помилками «написав у мессенджери» і досі стоїть © 2021 рік;\n• 44 із 46 фото не підписані для Google і щомісяця йде оплата за Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), виправити ці моменти й підтягнути пошук.\n\nЦікаво оновити на початку року?"
+  },
+  {
+    "id": "ua-125",
+    "batch": 3,
+    "name": "Марина Ходорова (Психолог, коуч, сексолог)",
+    "niche": "Онлайн-консультації психолога, коучинг",
+    "city": "Онлайн (Україна)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://maryna.com.ua/ru/",
+    "telegram_primary": "https://t.me/MarynaKHD",
+    "telegram_label": "@MarynaKHD — Maryna Khodorova",
+    "telegram_phone_fallback": "https://t.me/+380971882292",
+    "phone": "+380 97 188 22 92",
+    "phone_extra": "Онлайн-сесії",
+    "rating": "Прямий Telegram спеціалістки",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://maryna.com.ua/ru/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/MarynaKHD"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Дві одруківки просто під формою заявки («даных», «согалашаетесь»)",
+        "detail": "У тексті згоди під формою написано «персональных даных» і «вы согалашаетесь с Договором», а нижче в одному рядку стоїть українське «Усі права захищені»."
+      },
+      {
+        "severity": "high",
+        "title": "Усі 62 фото без описів для Google",
+        "detail": "Жодне з 62 зображень не оптимізоване під пошукові запити, внизу мітка Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення прибирає регулярні платежі (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Марино! Вдалого старту в 2027 році ✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на maryna.com.ua і помітив пару помітних дрібниць:\n• прямо під формою заявки дві одруківки — «даных» і «согалашаетесь», а внизу змішані мови;\n• усі 62 фото не налаштовані під пошук Google і внизу висить мітка Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), виправити помилки й підтягнути Google.\n\nЦікаво оновити на старті року?"
+  },
+  {
+    "id": "ua-126",
+    "batch": 3,
+    "name": "Невролог і психотерапевт Маргарита Марчук",
+    "niche": "Онлайн-консультації невролога та КПТ-психотерапевта",
+    "city": "Онлайн (Україна)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "http://medhelp.net.ua/myasthenia",
+    "telegram_primary": "https://t.me/med_help_pro",
+    "telegram_label": "@med_help_pro — Адміністратор лікаря Марчук Маргарити",
+    "telegram_phone_fallback": "",
+    "phone": "",
+    "phone_extra": "Instagram: @myasthenia_ua",
+    "rating": "Офіційний Telegram адміністратора лікаря",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "http://medhelp.net.ua/myasthenia"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/med_help_pro"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/myasthenia_ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Українська сторінка в Google російською + відкриття без захисту",
+        "detail": "Весь контент сторінки українською, але назва й опис для Google залишились російською («Маргарита Сергеевна Марчук»), а адреса відкривається без захищеного з'єднання."
+      },
+      {
+        "severity": "high",
+        "title": "Немає головного заголовка + усі 26 фото без SEO",
+        "detail": "Пошуковик не бачить головного заголовка сторінки, жодне з 26 фото не підписане, внизу Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення прибирає абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого початку 2027 року команді лікаря Маргарити Марчук 🩺✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на medhelp.net.ua/myasthenia і помітив пару моментів:\n• сторінка повністю українською, але в Google вона показується російською, ще й відкривається без захищеного з'єднання;\n• немає головного заголовка для пошуку і всі 26 фото без описів.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), увімкнути захист і налаштувати Google.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-127",
+    "batch": 3,
+    "name": "«Смачний шашлик» (Доставка та точки продажу)",
+    "niche": "Доставка шашлику та страв на мангалі",
+    "city": "Київ / Буча / Гостомель / Софіївська Борщагівка",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "http://smachnii-shashlik.com.ua/",
+    "telegram_primary": "https://t.me/smachnii_shashlik",
+    "telegram_label": "@smachnii_shashlik — Смачний шашлик",
+    "telegram_phone_fallback": "https://t.me/+380734089010",
+    "phone": "+380 73 408 90 10",
+    "phone_extra": "Точки: Буча, Гостомель, Софіївська Борщагівка, Київ",
+    "rating": "Прямий Telegram для замовлень",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "http://smachnii-shashlik.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/smachnii_shashlik"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/smachnii_shashlik"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Телефон не клікабельний + сайт відкривається без захисту",
+        "detail": "Номер +380 73 408 90 10 виведено просто текстом (із мобільного не натискається на дзвінок), адреса за замовчуванням без захищеного з'єднання."
+      },
+      {
+        "severity": "high",
+        "title": "Англійська кнопка «Contact us» внизу + немає головного заголовка",
+        "detail": "У футері лишилось «Contact us», усі 10 фото без описів для Google, висить Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Можна перенести на 0 грн/міс без регулярних платежів."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді «Смачний шашлик» 🔥🍖\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на smachnii-shashlik.com.ua і помітив пару моментів, через які легко втрачати замовлення з телефону:\n• номер телефону на сайті не клікабельний, а сам сайт відкривається без захищеного з'єднання;\n• немає головного заголовка для Google, внизу лишилось англійське «Contact us» і Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс) і все виправити.\n\nЦікаво оновити?"
+  },
+  {
+    "id": "ua-128",
+    "batch": 3,
+    "name": "YOYA Official (Дитячі коляски)",
+    "niche": "Офіційний дистриб'ютор дитячих колясок YOYA",
+    "city": "Київ (Петропавлівська Борщагівка)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://yoya-official.com.ua/",
+    "telegram_primary": "https://t.me/yoya_official",
+    "telegram_label": "@yoya_official — YOYA Ukraine",
+    "telegram_phone_fallback": "https://t.me/+380503610875",
+    "phone": "+380 50 361 08 75",
+    "phone_extra": "+380 67 484 66 16 (шоурум, вул. Оксамитова, 10)",
+    "rating": "Офіційний Telegram шоуруму YOYA",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://yoya-official.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/yoya_official"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/yoyaofficial.com.ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Російський блок із помилкою («в течении 15 минут») на українському сайті",
+        "detail": "Біля кнопок месенджерів залишилась фраза російською ще й із помилкою («Ответим в течении 15 минут»), плюс дата 2021 року."
+      },
+      {
+        "severity": "high",
+        "title": "Немає головного заголовка + усі 27 фото без SEO",
+        "detail": "Пошуковик не отримує головного заголовка й описів жодного з 27 фото колясок."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення повністю прибирає абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого початку 2027 року команді YOYA Official 👶✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на yoya-official.com.ua і помітив пару моментів:\n• біля кнопок месенджерів на українському сайті залишився російський текст із помилкою («Ответим в течении 15 минут»), а на сторінці ще 2021 рік;\n• немає головного заголовка для Google і всі 27 фото не підписані під пошук.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс) і все оновити.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-129",
+    "batch": 3,
+    "name": "RESERVIST (Курси підготовки цивільних)",
+    "niche": "Курси тактичної та військової підготовки цивільних",
+    "city": "Київ",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://reservist.com.ua/",
+    "telegram_primary": "https://t.me/Reservist_Manager",
+    "telegram_label": "@Reservist_Manager — RESERVIST Manager",
+    "telegram_phone_fallback": "https://t.me/+380637343329",
+    "phone": "+380 63 734 33 29",
+    "phone_extra": "Instagram: @reservist.ua",
+    "rating": "Офіційний Telegram менеджера курсів",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://reservist.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/Reservist_Manager"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/reservist.ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Одруківка «цівільних» просто в описі сайту для Google",
+        "detail": "У пошуковому сніпеті Google написано «Курс військової підготовки цівільних» (через «і» замість «и»)."
+      },
+      {
+        "severity": "high",
+        "title": "Усі 27 фото без SEO + дубльовані головні заголовки + © 2025",
+        "detail": "Жодне з 27 зображень не оптимізоване для Google, внизу застарілий рік 2025 і Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Можна перенести на 0 грн/міс без щомісячних витрат."
+      }
+    ],
+    "message": "Вітаю! Вдалого початку 2027 року команді RESERVIST 🛡️✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на reservist.com.ua і помітив кілька дрібниць:\n• прямо в описі сайту для Google одруківка «підготовки цівільних» (через «і»);\n• усі 27 фото не підписані для пошуку, дублюються головні заголовки, а внизу 2025 рік і Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прибрати помилки й підсилити Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-130",
+    "batch": 3,
+    "name": "Dogs Avenue (Товари для собак та котів)",
+    "niche": "Інтернет-магазин одягу, амуніції та лежанок для тварин",
+    "city": "Україна (доставка по всій країні)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://dogsavenue.com.ua/",
+    "telegram_primary": "https://t.me/dogsavenue_shop",
+    "telegram_label": "@dogsavenue_shop — DogsAvenue товари для тварин",
+    "telegram_phone_fallback": "",
+    "phone": "",
+    "phone_extra": "Instagram: @_dogsavenue_",
+    "rating": "Прямий Telegram-магазин (активні продажі)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://dogsavenue.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/dogsavenue_shop"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/_dogsavenue_"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Дуже важка головна сторінка — 1.28 МБ",
+        "detail": "Код однієї сторінки важить майже 1.3 МБ, через що каталог помітно повільніше відкривається з мобільного інтернету."
+      },
+      {
+        "severity": "high",
+        "title": "64 із 65 фото без SEO + немає головного заголовка + 2020 рік",
+        "detail": "Майже жодне фото товарів не оптимізоване для Google, на сторінці залишилась дата 2020 року і Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення прибирає регулярну абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю! Вдалого старту в 2027 році команді Dogs Avenue 🐾✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на dogsavenue.com.ua — класні товари, але помітив пару речей, які гальмують продажі:\n• головна сторінка дуже важка (понад 1.2 МБ) — довго вантажиться на телефонах;\n• 64 із 65 фото не налаштовані під Google, немає головного заголовка, а на сторінці ще 2020 рік.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити й підтягнути пошук.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-131",
+    "batch": 3,
+    "name": "«Гардини Студіо» (Штори під ключ)",
+    "niche": "Дизайн, пошиття та монтаж штор і карнизів",
+    "city": "Київ та Київська область",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://kievgardiny.com.ua/",
+    "telegram_primary": "https://t.me/Kievgardiny",
+    "telegram_label": "@Kievgardiny — Гардини studio",
+    "telegram_phone_fallback": "https://t.me/+380686350035",
+    "phone": "+380 68 635 00 35",
+    "phone_extra": "+380 73 635 00 35 (власний цех у Києві)",
+    "rating": "Прямий Telegram студії (19 років досвіду)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://kievgardiny.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/Kievgardiny"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/kievgardiny"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Головна сторінка перевантажена — 1.38 МБ",
+        "detail": "Через об'ємну верстку Tilda одна лише сторінка важить майже 1.4 МБ, що відчутно сповільнює відкриття на мобільних."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda + дрібний різнобій у назві",
+        "detail": "Унизу поруч стоять «Гардини студіо» і «Гардини Студіо», а щомісячну підписку Tilda можна повністю прибрати (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю! Вдалого старту в 2027 році команді «Гардини Студіо» 🪟✨\n\nЯ Олександр, веб-розробник і дизайнер. Дивився kievgardiny.com.ua — дуже достойна подача й портфоліо, але помітив технічний мінус:\n• через громіздку структуру Tilda головна сторінка важить аж 1.38 МБ — це помітно гальмує відкриття з телефонів;\n• плюс ви щомісяця платите за сам конструктор.\n\nМожу перенести сайт із Tilda без зміни вашого дизайну так, щоб він відкривався в рази швидше і коштував 0 грн/міс.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-132",
+    "batch": 3,
+    "name": "ClearChoice Україна (Космецевтика)",
+    "niche": "Професійна американська косметика для косметологів",
+    "city": "Київ (пр. Повітряних Сил, 56Б)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://clearchoice.com.ua/",
+    "telegram_primary": "https://t.me/ClearChoice_UA_Artem",
+    "telegram_label": "@ClearChoice_UA_Artem — Артем ClearChoice",
+    "telegram_phone_fallback": "https://t.me/+380664456504",
+    "phone": "+380 66 445 65 04",
+    "phone_extra": "+380 96 165 56 58",
+    "rating": "Прямий Telegram представника бренду",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://clearchoice.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/ClearChoice_UA_Artem"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/clearchoice_ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Перевантажена головна (656 КБ) + 64 із 87 фото без SEO",
+        "detail": "Сторінка важкувата для мобільного інтернету, більшість фото продуктів не підписані для Google."
+      },
+      {
+        "severity": "high",
+        "title": "Помилка «Крема анти-ейдж» просто на першому екрані",
+        "detail": "У переліку категорій написано «Крема анти-ейдж» замість «Креми», а внизу висить підпис Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення прибирає регулярні платежі (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Артеме! Вдалого початку 2027 року команді ClearChoice Україна ✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на clearchoice.com.ua і помітив пару моментів:\n• просто в категоріях на першому екрані помилка «Крема анти-ейдж», а внизу мітка Made on Tilda;\n• головна досить важка (понад 650 КБ) і 64 із 87 фото не налаштовані під пошук Google.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити його й підтягнути SEO.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-133",
+    "batch": 3,
+    "name": "ЕкоСадиба «Пан Атаман»",
+    "niche": "Міні-готель, окремі будиночки, баня та чан",
+    "city": "Східниця (Львівська обл.)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://pan-ataman.com.ua/",
+    "telegram_primary": "https://t.me/galina309",
+    "telegram_label": "@galina309 — Галина (контакти садиби)",
+    "telegram_phone_fallback": "https://t.me/+380506522122",
+    "phone": "+380 50 652 21 22",
+    "phone_extra": "смт Східниця, вул. Т. Шевченка, 162 д",
+    "rating": "Прямий Telegram власниці/адміністраторки",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://pan-ataman.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/galina309"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/pan.ataman.sadiba"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Усі 108 фото без SEO + важка сторінка (544 КБ)",
+        "detail": "Жодне зі 108 фото будиночків і території не оптимізоване під Google, сторінка повільно вантажиться на телефоні."
+      },
+      {
+        "severity": "high",
+        "title": "Немає головного заголовка + російське «(Сходница)» в назві",
+        "detail": "У заголовку для Google дописано «(Сходница)», немає головного заголовка сторінки, внизу висить Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення прибирає регулярні платежі (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Галино! Вдалого початку 2027 року й повної заповненості садибі «Пан Атаман» 🏡✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на pan-ataman.com.ua і помітив пару моментів, які гальмують бронювання з Google:\n• сторінка важкувата (544 КБ), жодне зі 108 фото не підписане для пошуку й немає головного заголовка;\n• у назві для Google залишилось російське «(Сходница)», а внизу висить Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити й підтягнути пошук.\n\nЦікаво оновити?"
+  },
+  {
+    "id": "ua-134",
+    "batch": 3,
+    "name": "Клуб розвитку дитини UpGrade Club",
+    "niche": "Підготовка до школи, ментальна арифметика та курси для дітей",
+    "city": "Україна / Онлайн",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://upgradeclub.com.ua/",
+    "telegram_primary": "https://t.me/igropedagog",
+    "telegram_label": "@igropedagog — Ірина Остапова (адміністратор)",
+    "telegram_phone_fallback": "https://t.me/+380672131524",
+    "phone": "+380 67 213 15 24",
+    "phone_extra": "+380 99 210 74 10",
+    "rating": "Прямий Telegram засновниці/адміністраторки",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://upgradeclub.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/igropedagog"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/upgrade.club.ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Обидва телефони не клікабельні + порожній опис для Google",
+        "detail": "Номери +38 067-213-15-24 і +38 099-210-74-10 не натискаються з телефону, а опис сайту для Google взагалі не заповнений."
+      },
+      {
+        "severity": "high",
+        "title": "Важка сторінка (516 КБ) + 40 із 41 фото без SEO",
+        "detail": "Немає головного заголовка, майже всі зображення не оптимізовані під пошук, внизу Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Можна перенести на безкоштовну платформу (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Ірино! Вдалого старту в 2027 році команді UpGrade Club 📚✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на upgradeclub.com.ua і помітив пару моментів:\n• обидва телефони в контактах не клікабельні з мобільного, а опис сайту для Google взагалі порожній;\n• сторінка важкувата (516 КБ), немає головного заголовка і 40 із 41 фото не підписані під пошук.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити його й налаштувати Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-135",
+    "batch": 3,
+    "name": "«Автосервіс Львів» (СТО)",
+    "niche": "Технічне обслуговування, ремонт авто та чіп-тюнінг",
+    "city": "Львів (Лапаївка, вул. Городоцька, 11В)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://www.autoservice--lviv.com.ua/",
+    "telegram_primary": "https://t.me/AUTOSERVICELV",
+    "telegram_label": "@AUTOSERVICELV — Автосервіс Львів",
+    "telegram_phone_fallback": "https://t.me/+380930680461",
+    "phone": "+380 93 068 04 61",
+    "phone_extra": "вул. Городоцька, 11В (Пн–Сб)",
+    "rating": "Прямий Telegram СТО (Львів)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://www.autoservice--lviv.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/AUTOSERVICELV"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/avto_servislviv"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Російське «Контакты» у меню + шаблонний номер у формі",
+        "detail": "На українському сайті у Львові залишився пункт «Контакты», а в полі заявки стоїть підказка +380 (99) 999-99-99."
+      },
+      {
+        "severity": "high",
+        "title": "Важка сторінка (346 КБ) + 20 із 22 фото без SEO",
+        "detail": "Майже всі зображення не оптимізовані під Google, внизу мітка Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення знімає регулярні платежі за конструктор (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді «Автосервіс Львів» 🔧✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на autoservice--lviv.com.ua і помітив пару моментів:\n• на українському сайті залишився російський пункт «Контакты», а внизу висить підпис Made on Tilda;\n• сторінка важкувата (346 КБ) і 20 із 22 фото не підписані під пошук Google.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити, прибрати помилки й підтягнути пошук по Львову.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-136",
+    "batch": 3,
+    "name": "Europereezd (Перевезення речей у Європу)",
+    "niche": "Квартирні переїзди та доставка речей Україна — Європа",
+    "city": "Україна — Європа",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://europereezd.com/",
+    "telegram_primary": "https://t.me/LeraMillion",
+    "telegram_label": "@LeraMillion — Валерія Вершиніна (та @sergvershinin)",
+    "telegram_phone_fallback": "https://t.me/+380507777253",
+    "phone": "+380 50 777 72 53",
+    "phone_extra": "Додатковий TG: @sergvershinin",
+    "rating": "Два прямі Telegram-контакти на сайті",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://europereezd.com/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/LeraMillion"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Усі 41 фото без SEO + немає головного заголовка для Google",
+        "detail": "Жодне з 41 зображення на сайті не налаштоване під пошук, пошуковик не бачить головного заголовка сторінки."
+      },
+      {
+        "severity": "high",
+        "title": "Помилка «будь-ласка» у формі заявки + підпис Made on Tilda",
+        "detail": "У формі консультації написано «будь-ласка» через дефіс, внизу висить мітка конструктора."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення прибирає регулярну абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Валеріє! Вдалого початку 2027 року команді Europereezd 🌍🚚\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на europereezd.com і помітив кілька моментів, які заважають у Google:\n• на сторінці немає головного заголовка для пошуку і всі 41 фото взагалі не підписані під Google;\n• у формі консультації помилка «будь-ласка» через дефіс, а внизу висить Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), виправити помилки й підсилити пошук.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-137",
+    "batch": 3,
+    "name": "Avtomove (Перевезення авто Україна–Європа)",
+    "niche": "Доставка автомобілів лафетом і перегін у Європу",
+    "city": "Ковель / Україна — Європа",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://avtomove.com.ua/",
+    "telegram_primary": "https://t.me/avtomove_ua",
+    "telegram_label": "@avtomove_ua — Avtomove_ua",
+    "telegram_phone_fallback": "https://t.me/+380967928821",
+    "phone": "+380 96 792 88 21",
+    "phone_extra": "+380 98 589 05 18",
+    "rating": "Прямий Telegram сервісу перевезення авто",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://avtomove.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/avtomove_ua"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/avtomove_ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Другий номер телефону не клікабельний + дубль © 2025 у футері",
+        "detail": "Номер +380 98 589 05 18 виведено просто текстом, у футері двічі повторено застарілий «© 2025 Avtomove_ua» і англійське «Back to top»."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата",
+        "detail": "Можна перенести на 0 грн/міс без регулярної абонплати."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді Avtomove 🚗🇪🇺\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на avtomove.com.ua — чіткий сайт, але помітив пару дрібниць:\n• другий номер телефону (+380 98...) не клікабельний із мобільного;\n• внизу двічі дублюється застарілий «© 2025», залишилось англійське «Back to top» і мітка Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прибрати ці помилки й підтягнути Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-138",
+    "batch": 3,
+    "name": "THE TRANSFER (VIP-перевезення Європа та Україна)",
+    "niche": "Персональні пасажирські VIP-трансфери",
+    "city": "Україна — Європа / Молдова",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://thetransfer.com.ua/ua",
+    "telegram_primary": "https://t.me/thetransfer_com_ua",
+    "telegram_label": "@thetransfer_com_ua — THE TRANSFER",
+    "telegram_phone_fallback": "https://t.me/+380734037115",
+    "phone": "+380 73 403 71 15",
+    "phone_extra": "Індивідуальний трансфер Україна — ЄС",
+    "rating": "Прямий Telegram консьєрж-сервісу",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://thetransfer.com.ua/ua"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/thetransfer_com_ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Головний заголовок для Google — просто «НАШІ ПОСЛУГИ»",
+        "detail": "Замість ключового опису VIP-трансферів у головному заголовку стоїть загальна фраза «НАШІ ПОСЛУГИ», а всі 36 фото без SEO."
+      },
+      {
+        "severity": "high",
+        "title": "Відгуки не оновлювались із квітня 2024 + Made on Tilda",
+        "detail": "Останній відгук датований 25.04.2024, а внизу висить підпис конструктора."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення прибирає регулярну абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді THE TRANSFER 🚘✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на thetransfer.com.ua/ua і помітив пару моментів, які послаблюють видимість у Google:\n• головним заголовком сторінки для пошуку стоїть загальне «НАШІ ПОСЛУГИ» замість VIP-трансферів, і всі 36 фото без описів;\n• відгуки датуються ще квітнем 2024, а внизу висить Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс) і підтягнути Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-139",
+    "batch": 3,
+    "name": "OXXO Cargo (Вантажні перевезення по Україні)",
+    "niche": "Міжміські вантажні перевезення меблів, техніки й товарів",
+    "city": "Київ / Львів / Одеса / Дніпро / Харків",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://oxxo-cargo.com.ua/",
+    "telegram_primary": "https://t.me/oxxo_cargo",
+    "telegram_label": "@oxxo_cargo — OXXO Cargo",
+    "telegram_phone_fallback": "https://t.me/+380638412538",
+    "phone": "+380 63 841 25 38",
+    "phone_extra": "Міжміські перевезення по всій Україні",
+    "rating": "Прямий Telegram для розрахунку маршруту",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://oxxo-cargo.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/oxxo_cargo"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "medium",
+        "title": "Один номер у шапці дублюється в двох різних форматах",
+        "detail": "У верхньому блоці поруч стоять `+380 63 841 25 38` і `+38 (063) 841-25-38`, що візуально перевантажує шапку."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата конструктора",
+        "detail": "Унизу висить технічна мітка конструктора та йде регулярна абонплата, яку можна прибрати повністю (0 грн/міс)."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді OXXO Cargo 🚛✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на oxxo-cargo.com.ua — акуратний і свіжий сайт, але помітив пару нюансів:\n• вгорі один і той самий номер виводиться двічі в різних форматах, а внизу висить підпис Made on Tilda;\n• щомісяця доводиться платити підписку за конструктор, хоча сайт легко працює взагалі без неї.\n\nМожу перенести ваш сайт із Tilda один в один на 0 грн/міс, прибрати дрібні баги й посилити Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-140",
+    "batch": 3,
+    "name": "BRATKO LOGISTIC (Вантажні перевезення)",
+    "niche": "Перевезення речей, меблів і техніки по Україні",
+    "city": "Україна",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://bratko.com.ua/",
+    "telegram_primary": "https://t.me/VyhivskyiD",
+    "telegram_label": "@VyhivskyiD — Dmytro (BRATKO LOGISTIC)",
+    "telegram_phone_fallback": "https://t.me/+380965922099",
+    "phone": "+380 96 592 20 99",
+    "phone_extra": "Домашні та офісні переїзди по Україні",
+    "rating": "Прямий Telegram керівника/менеджера",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://bratko.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/VyhivskyiD"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Порожній опис для Google і немає головного заголовка",
+        "detail": "У пошуку Google не заповнено опис компанії, а головний заголовок сторінки не заданий — сайт втрачає безкоштовний трафік."
+      },
+      {
+        "severity": "high",
+        "title": "Дублюється перший екран і кнопка Telegram захована лише внизу",
+        "detail": "Текст першого блоку дублюється двічі, внизу висить Made on Tilda та йде щомісячна оплата."
+      }
+    ],
+    "message": "Вітаю, Дмитре! Вдалого старту в 2027 році команді BRATKO LOGISTIC 🚚✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на bratko.com.ua і помітив пару речей, які заважають отримувати заявки з Google:\n• взагалі не заповнений опис сайту для пошуку і немає головного заголовка сторінки;\n• кнопка Telegram захована лише в самому низу поруч із підписом Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), виправити ці моменти й налаштувати Google.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-141",
+    "batch": 3,
+    "name": "Ремонтне управління «РУТА»",
+    "niche": "Ремонт квартир і будинків під ключ, дизайн-проєкти",
+    "city": "Київ (вул. Змієнка, 19)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://ruta-remont.com.ua/",
+    "telegram_primary": "https://t.me/ruta_remont",
+    "telegram_label": "@ruta_remont — Ремонтне управління РУТА",
+    "telegram_phone_fallback": "https://t.me/+380505432888",
+    "phone": "+380 50 543 28 88",
+    "phone_extra": "Instagram: @ruta.remont",
+    "rating": "Прямий Telegram ремонтної компанії (Київ)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://ruta-remont.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/ruta_remont"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/ruta.remont"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Усі 29 фото без SEO + важка сторінка (338 КБ)",
+        "detail": "Жодне з 29 фото робіт не налаштоване для пошуку Google, сторінка перевантажена для телефонів."
+      },
+      {
+        "severity": "high",
+        "title": "Застарілий рік RUTA 2025 і мітка Made on Tilda",
+        "detail": "Унизу досі стоїть 2025 рік і підпис конструктора, плюс щомісячна оплата Tilda."
+      }
+    ],
+    "message": "Доброго дня! Вдалого початку 2027 року команді «РУТА» 🏗️✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на ruta-remont.com.ua — сильна презентація об'єктів, але помітив пару моментів:\n• усі 29 фото робіт не підписані для Google і головна сторінка важкувата для мобільних (338 КБ);\n• внизу досі 2025 рік, висить підпис Made on Tilda і йде щомісячна оплата за конструктор.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити його й підтягнути Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-142",
+    "batch": 3,
+    "name": "Ательє «MAESTRA»",
+    "niche": "Ремонт, реставрація та пошив одягу",
+    "city": "Київ (вул. Ковпака, 3)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://maestra.com.ua/",
+    "telegram_primary": "https://t.me/maestra_atelier",
+    "telegram_label": "@maestra_atelier — MAESTRA ательє",
+    "telegram_phone_fallback": "https://t.me/+380990708702",
+    "phone": "+380 99 070 87 02",
+    "phone_extra": "м. Київ, вул. Ковпака, 3",
+    "rating": "Прямий Telegram ательє (Київ)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://maestra.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/maestra_atelier"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/maestra_atelier"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Застарілий «© 2024 Maestra» дублюється двічі внизу",
+        "detail": "У футері два рази поспіль стоїть «© 2024 Maestra» і підпис Made on Tilda."
+      },
+      {
+        "severity": "high",
+        "title": "Усі 6 фото без описів для Google + помилка «вкорочення джинс»",
+        "detail": "В описі для Google написано «вкорочення джинс» (правильно «джинсів»), зображення не оптимізовані під пошук."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення прибирає регулярну абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю! Вдалого старту в 2027 році команді ательє «MAESTRA» ✂️✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на maestra.com.ua — стильний сайт, але помітив пару дрібниць:\n• внизу двічі поспіль дублюється застарілий «© 2024 Maestra» і висить Made on Tilda;\n• усі фото не налаштовані під Google-пошук, а в описі для Google є дрібна помилка «вкорочення джинс».\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), усе виправити й підтягнути пошук по Києву.\n\nЦікаво оновити?"
+  },
+  {
+    "id": "ua-143",
+    "batch": 3,
+    "name": "Сервісна служба HackLock",
+    "niche": "Аварійне відкриття, ремонт та заміна замків",
+    "city": "Одеса",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://hacklock.od.ua/",
+    "telegram_primary": "https://t.me/HackLockOdesa",
+    "telegram_label": "@HackLockOdesa — Аварійне відкриття замків HACK LOCK",
+    "telegram_phone_fallback": "https://t.me/+380673749807",
+    "phone": "+380 67 374 98 07",
+    "phone_extra": "Instagram: @hacklock_odessa",
+    "rating": "Прямий Telegram екстреної служби (Одеса)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://hacklock.od.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/HackLockOdesa"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/hacklock_odessa"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Застарілий «© 2020-2023 HackLock» повторюється двічі внизу",
+        "detail": "У футері двічі поспіль вказано 2023 рік — клієнти в екстреній ситуації часто думають, що служба не працює."
+      },
+      {
+        "severity": "high",
+        "title": "8 із 10 фото без описів для Google + Made on Tilda",
+        "detail": "Зображення не оптимізовані для пошуку, внизу підпис конструктора та щомісячна оплата."
+      }
+    ],
+    "message": "Доброго дня! Вдалого старту в 2027 році команді HackLock 🔑✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на hacklock.od.ua і помітив пару моментів:\n• внизу двічі дублюється застарілий «© 2020-2023 HackLock» — для термінового сервісу це знижує довіру;\n• 8 із 10 фото не налаштовані під пошук Google і внизу висить підпис Made on Tilda.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), оновити все й підсилити Google по Одесі.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-144",
+    "batch": 3,
+    "name": "Gutalina (Крафтові солодощі без цукру)",
+    "niche": "Крафтові цукерки, торти та десерти без глютену і цукру",
+    "city": "Україна",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://gutalina.com.ua/",
+    "telegram_primary": "https://t.me/gutalina_raw",
+    "telegram_label": "@gutalina_raw — Tetiana (Кондитер Gutalina)",
+    "telegram_phone_fallback": "https://t.me/+380969397427",
+    "phone": "+380 96 939 74 27",
+    "phone_extra": "Крафтові десерти без цукру",
+    "rating": "Прямий Telegram кондитерки",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://gutalina.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/gutalina_raw"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Застарілий 2021 рік + російські фрагменти у формі («Спасибо!»)",
+        "detail": "На українському сайті форма відповідає російською, збереглася дата 2021 року і заголовок обрізаний («крафтових цукерок та десертів» з малої літери)."
+      },
+      {
+        "severity": "high",
+        "title": "Важка сторінка (443 КБ) + 8 із 13 фото без SEO",
+        "detail": "Сторінка довше відкривається з телефону, внизу висить підпис Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення знімає регулярні платежі за конструктор (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Тетяно! Вдалого й солодкого старту в 2027 році 🍫✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на gutalina.com.ua — дуже апетитні десерти, але помітив пару моментів:\n• на сторінці залишились 2021 рік, російське «Спасибо!» у формі й обрізаний заголовок із малої літери;\n• головна важкувата (443 КБ) і більшість фото не підписані під Google.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити його й виправити помилки.\n\nЦікаво оновити?"
+  },
+  {
+    "id": "ua-145",
+    "batch": 3,
+    "name": "Meet Not Meat (Рослинне м'ясо)",
+    "niche": "Виробник веганського та рослинного м'яса",
+    "city": "Україна / Польща",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://meetnotmeat.com.ua/",
+    "telegram_primary": "https://t.me/meetnotmeat",
+    "telegram_label": "@meetnotmeat — MEET NOT MEAT",
+    "telegram_phone_fallback": "https://t.me/+380674009393",
+    "phone": "+380 67 400 93 93",
+    "phone_extra": "Доставка по Україні + UA/PL сайт",
+    "rating": "Офіційний Telegram бренду",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://meetnotmeat.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/meetnotmeat"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Застарілий «© 2023» + немає головного заголовка для Google",
+        "detail": "У футері вказано 2023 рік, пошуковик не бачить головного заголовка сторінки, а 19 із 20 фото не підписані для SEO."
+      },
+      {
+        "severity": "high",
+        "title": "Важка сторінка (349 КБ) і мітка Made on Tilda",
+        "detail": "Через важку верстку сайт повільніше відкривається на мобільному, плюс регулярна оплата Tilda."
+      }
+    ],
+    "message": "Вітаю! Вдалого старту в 2027 році команді Meet Not Meat 🌱✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на meetnotmeat.com.ua — дуже живий і сміливий бренд, але помітив пару моментів:\n• внизу досі стоїть © 2023 рік і мітка Made on Tilda;\n• немає головного заголовка для Google, 19 із 20 фото не налаштовані під пошук і сторінка важкувата (349 КБ).\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), прискорити й підтягнути Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-146",
+    "batch": 3,
+    "name": "MOLLE Panel (Тактичні органайзери)",
+    "niche": "Виробник тактичних автоорганайзерів для військових та медиків",
+    "city": "Україна",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://molle.com.ua/",
+    "telegram_primary": "https://t.me/mollepanel",
+    "telegram_label": "@mollepanel — Molle Panel",
+    "telegram_phone_fallback": "https://t.me/+380730450450",
+    "phone": "+380 73 045 04 50",
+    "phone_extra": "Instagram: @mollepanel",
+    "rating": "Прямий Telegram виробника",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://molle.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/mollepanel"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/mollepanel"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Важка головна сторінка (488 КБ) + половина фото без SEO",
+        "detail": "Сторінка важить майже пів мегабайта, 16 із 32 зображень не оптимізовані під Google."
+      },
+      {
+        "severity": "medium",
+        "title": "Підпис Made on Tilda і щомісячна оплата",
+        "detail": "Унизу висить мітка конструктора, а Telegram захований у самому підвалі сайту."
+      }
+    ],
+    "message": "Вітаю! Вдалого старту в 2027 році команді MOLLE Panel 🛡️✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на molle.com.ua — крутий продукт, але помітив пару технічних нюансів:\n• головна сторінка важкувата для мобільних (майже 490 КБ), а половина фото (16 із 32) не налаштовані під пошук Google;\n• внизу висить підпис Made on Tilda і йде щомісячна оплата за конструктор.\n\nМожу перенести сайт із Tilda на 0 грн/міс, прискорити його й підтягнути SEO.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-147",
+    "batch": 3,
+    "name": "Kriston (Бренд жіночого одягу)",
+    "niche": "Жіночий одяг: сукні, костюми, корсети, пальта",
+    "city": "Україна",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://kriston.com.ua/",
+    "telegram_primary": "https://t.me/kriston_clothes",
+    "telegram_label": "@kriston_clothes — Kriston",
+    "telegram_phone_fallback": "",
+    "phone": "",
+    "phone_extra": "Instagram: @kriston_clothes",
+    "rating": "Прямий Telegram-магазин одягу",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://kriston.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/kriston_clothes"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/kriston_clothes"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Порожній опис для Google + застарілий 2025 рік",
+        "detail": "Для пошуку взагалі не прописаний опис магазину, на сторінці залишилась дата 2025 року і мітка Made on Tilda."
+      },
+      {
+        "severity": "high",
+        "title": "Важка сторінка (374 КБ) + 7 із 9 фото без SEO",
+        "detail": "Головна довше відкривається з мобільного, більшість фото не підписані під пошук."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Можна перенести на 0 грн/міс без регулярних платежів."
+      }
+    ],
+    "message": "Вітаю! Вдалого старту в 2027 році команді Kriston 👗✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на kriston.com.ua — дуже стильний каталог, але помітив пару моментів:\n• для Google взагалі не заповнений опис магазину, 7 із 9 фото без SEO і сторінка важкувата (374 КБ);\n• залишився 2025 рік, підпис Made on Tilda і щомісячна оплата за конструктор.\n\nМожу перенести сайт із Tilda на 0 грн/міс, прискорити й налаштувати пошук.\n\nЦікаво оновити на початку року?"
+  },
+  {
+    "id": "ua-148",
+    "batch": 3,
+    "name": "РА «Пчола» (Поліграфія та зовнішня реклама)",
+    "niche": "Поліграфія, друк, сувеніри та зовнішня реклама",
+    "city": "Харків (Куликівський узвіз, 8/10)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://rapchela.com.ua/",
+    "telegram_primary": "https://t.me/jeb_jek",
+    "telegram_label": "@jeb_jek — Євгенія РА «Пчола»",
+    "telegram_phone_fallback": "https://t.me/+380980678602",
+    "phone": "+380 98 067 86 02",
+    "phone_extra": "+380 50 536 33 08 / +380 63 461 67 20",
+    "rating": "Прямий Telegram менеджерки/власниці (Харків)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://rapchela.com.ua/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/jeb_jek"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/ra.pchela"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Застарілий «© 2017-2023» повторюється двічі + російське «Спасибо!»",
+        "detail": "Унизу два рази поспіль стоїть 2023 рік, форма відповідає російською, висить мітка Made on Tilda."
+      },
+      {
+        "severity": "high",
+        "title": "Немає головного заголовка + 33 із 34 фото без SEO",
+        "detail": "Пошуковик не бачить головного заголовка й описів майже жодного фото."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Перенесення повністю прибирає абонплату (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Євгеніє! Вдалого старту в 2027 році команді «Пчола» 🐝✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на rapchela.com.ua і помітив кілька моментів:\n• внизу двічі дублюється застарілий «© 2017-2023», а форма заявки відповідає російською («Спасибо!»);\n• немає головного заголовка для Google і 33 із 34 фото взагалі не підписані під пошук.\n\nМожу перенести сайт із Tilda без щомісячної оплати (0 грн/міс), оновити все й підтягнути Google по Харкову.\n\nАктуально зараз?"
+  },
+  {
+    "id": "ua-149",
+    "batch": 3,
+    "name": "Yoga•Point (Йога та остеопатія — Олександра Коблова)",
+    "niche": "Індивідуальна йога, остеопатія та реабілітація",
+    "city": "Київ / Рівне",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://yogapoint.com.ua/osteopath",
+    "telegram_primary": "https://t.me/yogapointrivne",
+    "telegram_label": "@yogapointrivne — Yoga•Point Йога та Остеопатія",
+    "telegram_phone_fallback": "https://t.me/+380971581348",
+    "phone": "+380 97 158 13 48",
+    "phone_extra": "Instagram: @osteopat_koblova",
+    "rating": "Прямий Telegram студії (Київ / Рівне)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://yogapoint.com.ua/osteopath"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/yogapointrivne"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/osteopat_koblova"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Застарілий «© 2017-2025» + слабкий головний заголовок із одного слова",
+        "detail": "Головним заголовком стоїть просто «Остеопат» без міста й спеціалізації, а внизу 2025 рік і Made on Tilda."
+      },
+      {
+        "severity": "medium",
+        "title": "Верхнє меню дублюється 3 рази + щомісячна оплата Tilda",
+        "detail": "Через зайві приховані шапки меню дублюється, а підписку Tilda можна прибрати повністю (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю, Олександро! Вдалого й гармонійного старту в 2027 році 🧘‍♀️✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на yogapoint.com.ua/osteopath і помітив пару моментів:\n• головний заголовок для Google складається з одного слова «Остеопат» (без Києва/Рівного), що знижує переходи з пошуку;\n• внизу досі 2025 рік, підпис Made on Tilda і йде щомісячна оплата за конструктор.\n\nМожу перенести сайт із Tilda на 0 грн/міс, оновити деталі й підтягнути Google.\n\nЦікаво обговорити?"
+  },
+  {
+    "id": "ua-150",
+    "batch": 3,
+    "name": "Подологічний центр «Ваш Подолог»",
+    "niche": "Медичний педикюр, лікування врослих нігтів і стоп",
+    "city": "Київ (Троєщина, вул. Милославська, 43)",
+    "country": "Україна",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "has_direct_tg": true,
+    "website": "https://vashpodolog.com.ua/home",
+    "telegram_primary": "https://t.me/vashpodologcentr",
+    "telegram_label": "@vashpodologcentr — Ваш Подолог (центр Лаури Токаренко)",
+    "telegram_phone_fallback": "https://t.me/+380935494453",
+    "phone": "+380 93 549 44 53",
+    "phone_extra": "Троєщина, вул. Милославська, 43",
+    "rating": "Прямий Telegram подологічного центру (Київ)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://vashpodolog.com.ua/home"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/vashpodologcentr"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/vashpodolog.com.ua"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "medium",
+        "title": "Кнопка Telegram захована аж у самому низу + підпис Made on Tilda",
+        "detail": "На мобільному клієнту треба прогорнути весь сайт, щоб знайти Telegram, а внизу висить мітка конструктора."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна оплата Tilda",
+        "detail": "Сайт легкий і акуратний — ідеальний кандидат на перенесення без зміни дизайну, щоб назавжди прибрати щомісячну оплату (0 грн/міс)."
+      }
+    ],
+    "message": "Вітаю! Вдалого початку 2027 року команді «Ваш Подолог» 🦶✨\n\nЯ Олександр, веб-розробник і дизайнер. Заходив на vashpodolog.com.ua — дуже охайний і зрозумілий сайт, але помітив пару практичних речей:\n• кнопка запису в Telegram захована аж у самому низу сторінки, а під нею висить підпис Made on Tilda;\n• ви щомісяця платите за конструктор, хоча такий сайт легко працює на 0 грн/міс.\n\nМожу перенести його один в один без щомісячної оплати, підняти Telegram у швидкий доступ і підсилити Google.\n\nЦікаво обговорити?"
   }
 ]
