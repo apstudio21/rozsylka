@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "pl-001",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Anastasiia Rud Hairstylist",
+    "niche": "Стиліст зачісок та навчання",
+    "city": "Wrocław",
+    "country": "Польща",
+    "platform": "Tilda (піддомен .tilda.ws)",
+    "platform_type": "tilda_ws",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "http://rud.hairstylist.tilda.ws/",
+    "whatsapp_primary": "https://wa.me/48574691213",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 574 691 213)",
+    "phone": "+48 574 691 213",
+    "phone_extra": "",
+    "rating": "Приватний майстер (Вроцлав)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "http://rud.hairstylist.tilda.ws/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48574691213"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/rud.hairstylist/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Піддомен .tilda.ws без HTTPS",
+        "detail": "Технічна адреса .tilda.ws замість власного домену, рекламний банер Tilda внизу, сайт відкривається без захищеного HTTPS."
+      },
+      {
+        "severity": "critical",
+        "title": "Одруківки просто на сторінці",
+        "detail": "У текстах сайту знайдено: «zl» без польської літери «ł»."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; немає опису сторінки для пошукової видачі; 7 із 7 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę rud.hairstylist.tilda.ws i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona działa na subdomenie .tilda.ws i bez zabezpieczonego połączenia (kłódki w przeglądarce);\n• w cenniku ceny wpisano jako „zl” zamiast „zł”, a część opisów wymaga dopracowania językowego.\n\nMogę przenieść stronę na Państwa własną domenę tak, aby nie płacić już co miesiąc za kreator (0 zł/mies.), poprawić wszystkie błędy, przyspieszyć działanie na telefonach i ustawić ją pod wyszukiwarkę Google. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-002",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Estet Stomatologia",
+    "niche": "Стоматологічна клініка",
+    "city": "Wrocław",
+    "country": "Польща",
+    "platform": "Tilda (піддомен .tilda.ws)",
+    "platform_type": "tilda_ws",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "http://estet.stomatologia.tilda.ws/",
+    "whatsapp_primary": "https://wa.me/48735954747",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 735 954 747)",
+    "phone": "+48 735 954 747",
+    "phone_extra": "+48 780 501 222",
+    "rating": "4.6 ★ (60 відгуків Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "http://estet.stomatologia.tilda.ws/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48735954747"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://instagram.com/stomatologia_estet_"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Піддомен .tilda.ws без HTTPS",
+        "detail": "Технічна адреса .tilda.ws замість власного домену, рекламний банер Tilda внизу, сайт відкривається без захищеного HTTPS."
+      },
+      {
+        "severity": "critical",
+        "title": "Одруківки просто на сторінці",
+        "detail": "У текстах сайту знайдено: «Higijenizacja / Higijenistka»."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; немає опису сторінки для пошукової видачі; 6 із 11 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę estet.stomatologia.tilda.ws i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona działa na subdomenie .tilda.ws i bez zabezpieczonego połączenia (kłódki w przeglądarce);\n• w opisach zabiegów są literówki (m.in. „Higijenizacja / Higijenistka”).\n\nMogę przenieść stronę na Państwa własną domenę tak, aby nie płacić już co miesiąc za kreator (0 zł/mies.), poprawić wszystkie błędy, przyspieszyć działanie na telefonach i ustawić ją pod wyszukiwarkę Google. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-003",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "AIR.KOBIDO",
+    "niche": "Масаж обличчя Kobido",
+    "city": "Polska",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "https://air-kobido.pl/",
+    "whatsapp_primary": "https://wa.me/48513179388",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 513 179 388)",
+    "phone": "+48 513 179 388",
+    "phone_extra": "",
+    "rating": "Студія масажу Kobido",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://air-kobido.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48513179388"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/air.kobido"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Нестиснуті важкі фото (556 КБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 556 КБ) — це помітно гальмує відкриття з телефону."
+      },
+      {
+        "severity": "high",
+        "title": "Застарілий рік © 2023 у футері",
+        "detail": "У нижній частині сайту досі вказано 2023 рік — клієнти можуть подумати, що сайт давно не оновлюється."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; немає опису сторінки для пошукової видачі; 6 із 7 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę air-kobido.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 556 KB) spowalniają otwieranie strony na telefonach;\n• w stopce nadal widnieje nieaktualny rok 2023.\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-004",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "DEP Salon",
+    "niche": "Салон краси (манікюр, бʼюті)",
+    "city": "Warszawa (Ochota / Ursynów)",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://depsalon.pl/",
+    "whatsapp_primary": "https://wa.me/48573580988",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 573 580 988)",
+    "phone": "+48 573 580 988",
+    "phone_extra": "+48 573 569 966",
+    "rating": "Мережа салонів у Варшаві",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://depsalon.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48573580988"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/dep.salon/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; 12 із 12 фото не підписані для пошуку."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Tilda)",
+        "detail": "Сайт працює на платному конструкторі Tilda — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę depsalon.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku;\n• są braki w ustawieniach pod Google (brakuje głównego nagłówka strony).\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-005",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "PolarSPA",
+    "niche": "Виробництво балій та SPA-купелей",
+    "city": "Polska",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://polarspa.pl/",
+    "whatsapp_primary": "https://wa.me/48668835940",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 668 835 940)",
+    "phone": "+48 668 835 940",
+    "phone_extra": "+48 784 075 550",
+    "rating": "Виробництво та доставка по Польщі",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://polarspa.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48668835940"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/polarspa.com.pl/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      },
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (738 КБ)",
+        "detail": "Код головної сторінки важить 738 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; 26 із 27 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę polarspa.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku;\n• strona jest mocno obciążona i wolniej ładuje się na telefonach.\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-006",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "TASHA Piercing Studio",
+    "niche": "Студія пірсингу",
+    "city": "Polska",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://tashapiercing.pl/",
+    "whatsapp_primary": "https://wa.me/48572482485",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 572 482 485)",
+    "phone": "+48 572 482 485",
+    "phone_extra": "+48 791 468 546",
+    "rating": "Студія пірсингу",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://tashapiercing.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48572482485"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/tkachuk.piercing"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      },
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (1465 КБ)",
+        "detail": "Код головної сторінки важить 1465 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; немає опису сторінки для пошукової видачі."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę tashapiercing.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku;\n• strona jest mocno obciążona i wolniej ładuje się na telefonach.\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-007",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Express Oil Change / Автосервіс Варшава",
+    "niche": "Автосервіс та шиномонтаж",
+    "city": "Warszawa",
+    "country": "Польща",
+    "platform": "Tilda (піддомен .tilda.ws)",
+    "platform_type": "tilda_ws",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "http://expressoilchangewaw.tilda.ws/",
+    "whatsapp_primary": "https://wa.me/48510623095",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 510 623 095)",
+    "phone": "+48 510 623 095",
+    "phone_extra": "",
+    "rating": "Автосервіс у Варшаві",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "http://expressoilchangewaw.tilda.ws/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48510623095"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Піддомен .tilda.ws без HTTPS",
+        "detail": "Технічна адреса .tilda.ws замість власного домену, рекламний банер Tilda внизу, сайт відкривається без захищеного HTTPS."
+      },
+      {
+        "severity": "critical",
+        "title": "Одруківки просто на сторінці",
+        "detail": "У текстах сайту знайдено: «zl» без польської літери «ł»."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę expressoilchangewaw.tilda.ws i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona działa na subdomenie .tilda.ws i bez zabezpieczonego połączenia (kłódki w przeglądarce);\n• w cenniku ceny wpisano jako „zl” zamiast „zł”, a część opisów wymaga dopracowania językowego.\n\nMogę przenieść stronę na Państwa własną domenę tak, aby nie płacić już co miesiąc za kreator (0 zł/mies.), poprawić wszystkie błędy, przyspieszyć działanie na telefonach i ustawić ją pod wyszukiwarkę Google. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-008",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "AVE Piękno & Zdrowie",
+    "niche": "Відбілювання зубів, масаж, депіляція",
+    "city": "Kraków",
+    "country": "Польща",
+    "platform": "Tilda (піддомен .tilda.ws)",
+    "platform_type": "tilda_ws",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://ave-krk.tilda.ws/wybielaniezebow",
+    "whatsapp_primary": "https://wa.me/48512682444",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 512 682 444)",
+    "phone": "+48 512 682 444",
+    "phone_extra": "",
+    "rating": "4.8 ★ (77 відгуків Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://ave-krk.tilda.ws/wybielaniezebow"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48512682444"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/ave_wybielanie_zebow/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Піддомен .tilda.ws і реклама конструктора",
+        "detail": "Технічна адреса .tilda.ws замість власного домену, рекламний банер Tilda внизу."
+      },
+      {
+        "severity": "critical",
+        "title": "Одруківки просто на сторінці",
+        "detail": "У текстах сайту знайдено: «Higijenizacja / Higijenistka»."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę ave-krk.tilda.ws i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona działa na technicznej subdomenie .tilda.ws z reklamą kreatora w stopce;\n• w opisach zabiegów są literówki (m.in. „Higijenizacja / Higijenistka”).\n\nMogę przenieść stronę na Państwa własną domenę tak, aby nie płacić już co miesiąc za kreator (0 zł/mies.), poprawić wszystkie błędy, przyspieszyć działanie na telefonach i ustawić ją pod wyszukiwarkę Google. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-009",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "The Serwis",
+    "niche": "Велосервіс",
+    "city": "Poznań",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://theserwis.pl/",
+    "whatsapp_primary": "https://wa.me/48731324072",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 731 324 072)",
+    "phone": "+48 731 324 072",
+    "phone_extra": "",
+    "rating": "Веломайстерня у Познані",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://theserwis.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48731324072"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (473 КБ)",
+        "detail": "Код головної сторінки важить 473 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "42 із 43 фото не підписані для пошуку."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Tilda)",
+        "detail": "Сайт працює на платному конструкторі Tilda — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę theserwis.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona jest mocno obciążona i wolniej ładuje się na telefonach;\n• są braki w ustawieniach pod Google (większość zdjęć (42 z 43) nie ma opisów dla wyszukiwarki).\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-010",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Kogart Group",
+    "niche": "Бухгалтерія та супровід бізнесу",
+    "city": "Warszawa",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://kogart.eu/",
+    "whatsapp_primary": "https://wa.me/48797735555",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 797 735 555)",
+    "phone": "+48 797 735 555",
+    "phone_extra": "+48 573 600 711",
+    "rating": "4.4 ★ (142 відгуки Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://kogart.eu/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48797735555"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/kogart.group/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (540 КБ)",
+        "detail": "Код головної сторінки важить 540 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "14 із 14 фото не підписані для пошуку."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Tilda)",
+        "detail": "Сайт працює на платному конструкторі Tilda — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę kogart.eu i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona jest mocno obciążona i wolniej ładuje się na telefonach;\n• są braki w ustawieniach pod Google (większość zdjęć (14 z 14) nie ma opisów dla wyszukiwarki).\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-011",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "TK Laser",
+    "niche": "Лазерна епіляція",
+    "city": "Warszawa",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://tk-laser.pl/",
+    "whatsapp_primary": "https://wa.me/48889357711",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 889 357 711)",
+    "phone": "+48 889 357 711",
+    "phone_extra": "+48 732 081 929",
+    "rating": "Українська мережа у Варшаві",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://tk-laser.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48889357711"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/tk.laser.poland/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Одруківки просто на сторінці",
+        "detail": "У текстах сайту знайдено: «Oddzowiny» замість «Oddzwonimy»."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; 47 із 59 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę tk-laser.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• w formularzu jest literówka „Oddzowiny” zamiast „Oddzwonimy”;\n• są braki w ustawieniach pod Google (brakuje głównego nagłówka strony).\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-012",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Golden Dragon Detailing",
+    "niche": "Автодетейлінг та кераміка",
+    "city": "Gdańsk",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://detailing-gd.pl/",
+    "whatsapp_primary": "https://wa.me/48726884666",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 726 884 666)",
+    "phone": "+48 726 884 666",
+    "phone_extra": "+48 500 109 209",
+    "rating": "Автодетейлінг у Гданську",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://detailing-gd.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48726884666"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/golden_dragon_gdansk/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Нестиснуті важкі фото (2.6 МБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 2.6 МБ) — це помітно гальмує відкриття з телефону."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Tilda)",
+        "detail": "Сайт працює на платному конструкторі Tilda — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę detailing-gd.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 2.6 MB) spowalniają otwieranie strony na telefonach;\n• strona stoi na płatnym kreatorze (Tilda), co wiąże się ze stałym abonamentem i ograniczeniami szybkości.\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-013",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Fast Line Studio",
+    "niche": "Мережа салонів краси",
+    "city": "Kraków / Warszawa",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://fastlinestudio.pl/krakow/",
+    "whatsapp_primary": "https://wa.me/48780755709",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 780 755 709)",
+    "phone": "+48 780 755 709",
+    "phone_extra": "+48 574 070 284",
+    "rating": "Міжнародна мережа (UA/PL)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://fastlinestudio.pl/krakow/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48780755709"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/fastline.studio_polska/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Нестиснуті важкі фото (642 КБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 642 КБ) — це помітно гальмує відкриття з телефону."
+      },
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      },
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (1013 КБ)",
+        "detail": "Код головної сторінки важить 1013 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę fastlinestudio.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 642 KB) spowalniają otwieranie strony na telefonach;\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-014",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Jacuzzi Apartments Katowice",
+    "niche": "Апартаменти з джакузі",
+    "city": "Katowice",
+    "country": "Польща",
+    "platform": "Tilda (піддомен .tilda.ws)",
+    "platform_type": "tilda_ws",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "http://jacuzziapt.tilda.ws/",
+    "whatsapp_primary": "https://wa.me/48575072565",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 575 072 565)",
+    "phone": "+48 575 072 565",
+    "phone_extra": "",
+    "rating": "Оренда апартаментів у Катовіце",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "http://jacuzziapt.tilda.ws/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48575072565"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Піддомен .tilda.ws без HTTPS",
+        "detail": "Технічна адреса .tilda.ws замість власного домену, рекламний банер Tilda внизу, сайт відкривається без захищеного HTTPS."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "8 із 8 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę jacuzziapt.tilda.ws i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona działa na subdomenie .tilda.ws i bez zabezpieczonego połączenia (kłódki w przeglądarce);\n• są braki w ustawieniach pod Google (większość zdjęć (8 z 8) nie ma opisów dla wyszukiwarki).\n\nMogę przenieść stronę na Państwa własną domenę tak, aby nie płacić już co miesiąc za kreator (0 zł/mies.), poprawić wszystkie błędy, przyspieszyć działanie na telefonach i ustawić ją pod wyszukiwarkę Google. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-015",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "LAMA Clinic",
+    "niche": "Стоматологічна клініка",
+    "city": "Warszawa (Mokotów / Wola)",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://lamaclinic.pl/",
+    "whatsapp_primary": "https://wa.me/48451122811",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 451 122 811)",
+    "phone": "+48 451 122 811",
+    "phone_extra": "+48 571 242 277",
+    "rating": "4.9 ★ (754 відгуки Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://lamaclinic.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48451122811"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/lama.stomatologia/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Нестиснуті важкі фото (777 КБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 777 КБ) — це помітно гальмує відкриття з телефону."
+      },
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      },
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (467 КБ)",
+        "detail": "Код головної сторінки важить 467 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę lamaclinic.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 777 KB) spowalniają otwieranie strony na telefonach;\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-016",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "SeedWay Coworking",
+    "niche": "Коворкінг",
+    "city": "Wrocław",
+    "country": "Польща",
+    "platform": "Tilda (піддомен .tilda.ws)",
+    "platform_type": "tilda_ws",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://seedwaycoworking.tilda.ws/",
+    "whatsapp_primary": "https://wa.me/48574609634",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 574 609 634)",
+    "phone": "+48 574 609 634",
+    "phone_extra": "",
+    "rating": "5.0 ★ (6 відгуків Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://seedwaycoworking.tilda.ws/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48574609634"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/seedway_agro"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Піддомен .tilda.ws і реклама конструктора",
+        "detail": "Технічна адреса .tilda.ws замість власного домену."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "6 із 8 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę seedwaycoworking.tilda.ws i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona działa na technicznej subdomenie .tilda.ws z reklamą kreatora w stopce;\n• są braki w ustawieniach pod Google (większość zdjęć (6 z 8) nie ma opisów dla wyszukiwarki).\n\nMogę przenieść stronę na Państwa własną domenę tak, aby nie płacić już co miesiąc za kreator (0 zł/mies.), poprawić wszystkie błędy, przyspieszyć działanie na telefonach i ustawić ją pod wyszukiwarkę Google. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-017",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Hiperkursy",
+    "niche": "Онлайн-школа мов та репетиторство",
+    "city": "Polska (Online)",
+    "country": "Польща",
+    "platform": "Wix",
+    "platform_type": "wix",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://www.hiperkursy.pl/",
+    "whatsapp_primary": "https://wa.me/48518408709",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 518 408 709)",
+    "phone": "+48 518 408 709",
+    "phone_extra": "+48 571 119 549",
+    "rating": "5381 випускник",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://www.hiperkursy.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48518408709"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/hiperkursy/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (1465 КБ)",
+        "detail": "Код головної сторінки важить 1465 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Wix)",
+        "detail": "Сайт працює на платному конструкторі Wix — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę hiperkursy.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona jest mocno obciążona i wolniej ładuje się na telefonach;\n• strona stoi na płatnym kreatorze (Wix), co wiąże się ze stałym abonamentem i ograniczeniami szybkości.\n\nMogę przenieść stronę z Wix na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-018",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Galicja Tłumaczenia",
+    "niche": "Бюро перекладів",
+    "city": "Kraków",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "http://galicja-tlumaczenia.pl/",
+    "whatsapp_primary": "https://wa.me/48606265715",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 606 265 715)",
+    "phone": "+48 606 265 715",
+    "phone_extra": "+48 509 150 225",
+    "rating": "Бюро перекладів у Кракові",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "http://galicja-tlumaczenia.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48606265715"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Незахищене зʼєднання HTTP",
+        "detail": "Браузери позначають сайт як «Небезпечний», що відлякує клієнтів і знижує позиції в Google."
+      },
+      {
+        "severity": "high",
+        "title": "Застарілий рік © 2019 у футері",
+        "detail": "У нижній частині сайту досі вказано 2019 рік — клієнти можуть подумати, що сайт давно не оновлюється."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Дублюється головний заголовок (2 шт.); немає опису сторінки для пошукової видачі; 3 із 6 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę galicja-tlumaczenia.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona otwiera się bez bezpiecznego połączenia (przeglądarki oznaczają ją jako niezabezpieczoną);\n• w stopce nadal widnieje nieaktualny rok 2019.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-019",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "ReFace Expert / Szkoła Masażu",
+    "niche": "Курси масажу обличчя Kobido",
+    "city": "Polska (Online)",
+    "country": "Польща",
+    "platform": "Weblium",
+    "platform_type": "other_builder",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "https://kobidokurs.pl/",
+    "whatsapp_primary": "https://wa.me/48799056077",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 799 056 077)",
+    "phone": "+48 799 056 077",
+    "phone_extra": "",
+    "rating": "Школа масажу обличчя",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://kobidokurs.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48799056077"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      },
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (843 КБ)",
+        "detail": "Код головної сторінки важить 843 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; немає опису сторінки для пошукової видачі; 107 із 122 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę kobidokurs.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku;\n• strona jest mocno obciążona i wolniej ładuje się na telefonach.\n\nMogę przenieść stronę z płatnego kreatora na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-020",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Fizjoterapia Dawid Lewenda",
+    "niche": "Фізіотерапія та масаж",
+    "city": "Wrocław",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://wroclawfizjoterapeuta.pl/",
+    "whatsapp_primary": "https://wa.me/48663552967",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 663 552 967)",
+    "phone": "+48 663 552 967",
+    "phone_extra": "",
+    "rating": "5.0 ★ (10 відгуків Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://wroclawfizjoterapeuta.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48663552967"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/dawid.lewenda/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Нестиснуті важкі фото (480 КБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 480 КБ) — це помітно гальмує відкриття з телефону."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "7 із 18 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę wroclawfizjoterapeuta.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 480 KB) spowalniają otwieranie strony na telefonach;\n• są braki w ustawieniach pod Google (większość zdjęć (7 z 18) nie ma opisów dla wyszukiwarki).\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-021",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Motorbike Barbershop",
+    "niche": "Барбершоп",
+    "city": "Kraków",
+    "country": "Польща",
+    "platform": "Wix",
+    "platform_type": "wix",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "https://www.motorbikebarbershop.pl/",
+    "whatsapp_primary": "https://wa.me/48536950451",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 536 950 451)",
+    "phone": "+48 536 950 451",
+    "phone_extra": "+48 576 182 891",
+    "rating": "Барбершоп у Кракові",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://www.motorbikebarbershop.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48536950451"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/motorbike.barbershop"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Застарілий рік © 2023 у футері",
+        "detail": "У нижній частині сайту досі вказано 2023 рік — клієнти можуть подумати, що сайт давно не оновлюється."
+      },
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (1087 КБ)",
+        "detail": "Код головної сторінки важить 1087 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Дублюється головний заголовок (4 шт.)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę motorbikebarbershop.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• w stopce nadal widnieje nieaktualny rok 2023;\n• strona jest mocno obciążona i wolniej ładuje się na telefonach.\n\nMogę przenieść stronę z Wix na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-022",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "MixMaster — Płukanie nagrzewnicy",
+    "niche": "Автосервіс (промивка пічок)",
+    "city": "Poznań",
+    "country": "Польща",
+    "platform": "Tilda (піддомен .tilda.ws)",
+    "platform_type": "tilda_ws",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": false,
+    "website": "https://mixmaster.tilda.ws/plukanienagrzewnicypoznan",
+    "whatsapp_primary": "https://wa.me/48881131357",
+    "whatsapp_label": "Мобільний номер PL (+48 881 131 357)",
+    "phone": "+48 881 131 357",
+    "phone_extra": "",
+    "rating": "Автосервіс у Познані",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://mixmaster.tilda.ws/plukanienagrzewnicypoznan"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48881131357"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Піддомен .tilda.ws і реклама конструктора",
+        "detail": "Технічна адреса .tilda.ws замість власного домену, рекламний банер Tilda внизу."
+      },
+      {
+        "severity": "high",
+        "title": "Застарілий рік © 2024 у футері",
+        "detail": "У нижній частині сайту досі вказано 2024 рік — клієнти можуть подумати, що сайт давно не оновлюється."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; немає опису сторінки для пошукової видачі."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę mixmaster.tilda.ws i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona działa na technicznej subdomenie .tilda.ws z reklamą kreatora w stopce;\n• w stopce nadal widnieje nieaktualny rok 2024.\n\nMogę przenieść stronę na Państwa własną domenę tak, aby nie płacić już co miesiąc za kreator (0 zł/mies.), poprawić wszystkie błędy, przyspieszyć działanie na telefonach i ustawić ją pod wyszukiwarkę Google. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-023",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Szkoła Języka Polskiego Together",
+    "niche": "Школа польської мови",
+    "city": "Warszawa / Kraków / Wrocław",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "https://together.edu.pl/",
+    "whatsapp_primary": "https://wa.me/48576230090",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 576 230 090)",
+    "phone": "+48 576 230 090",
+    "phone_extra": "+48 730 954 779",
+    "rating": "Мережа мовних шкіл у Польщі",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://together.edu.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48576230090"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/together.school/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Застарілий рік © 2024 у футері",
+        "detail": "У нижній частині сайту досі вказано 2024 рік — клієнти можуть подумати, що сайт давно не оновлюється."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "31 із 33 фото не підписані для пошуку."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Tilda)",
+        "detail": "Сайт працює на платному конструкторі Tilda — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę together.edu.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• w stopce nadal widnieje nieaktualny rok 2024;\n• są braki w ustawieniach pod Google (większość zdjęć (31 z 33) nie ma opisów dla wyszukiwarki).\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-024",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "WMoto Serwis Motocyklowy",
+    "niche": "Мотосервіс та ремонт",
+    "city": "Książenice / Warszawa",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "https://wmoto.eu/",
+    "whatsapp_primary": "https://wa.me/48696540757",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 696 540 757)",
+    "phone": "+48 696 540 757",
+    "phone_extra": "",
+    "rating": "Мотосервіс під Варшавою",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://wmoto.eu/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48696540757"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/wmoto.grodziskmazowiecki/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Tilda)",
+        "detail": "Сайт працює на платному конструкторі Tilda — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę wmoto.eu i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• są braki w ustawieniach pod Google (brakuje głównego nagłówka strony);\n• strona stoi na płatnym kreatorze (Tilda), co wiąże się ze stałym abonamentem i ograniczeniami szybkości.\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-025",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "AMA Auto Serwis",
+    "niche": "Автосервіс та ремонт авто",
+    "city": "Bielsko-Biała",
+    "country": "Польща",
+    "platform": "Tilda (піддомен .tilda.ws)",
+    "platform_type": "tilda_ws",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": false,
+    "website": "http://amaserwis.tilda.ws/",
+    "whatsapp_primary": "https://wa.me/48690483595",
+    "whatsapp_label": "Мобільний номер PL (+48 690 483 595)",
+    "phone": "+48 690 483 595",
+    "phone_extra": "",
+    "rating": "4.8 ★ (56 відгуків Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "http://amaserwis.tilda.ws/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48690483595"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Піддомен .tilda.ws без HTTPS",
+        "detail": "Технічна адреса .tilda.ws замість власного домену, рекламний банер Tilda внизу, сайт відкривається без захищеного HTTPS."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; 6 із 7 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę amaserwis.tilda.ws i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona działa na subdomenie .tilda.ws i bez zabezpieczonego połączenia (kłódki w przeglądarce);\n• są braki w ustawieniach pod Google (brakuje głównego nagłówka strony).\n\nMogę przenieść stronę na Państwa własną domenę tak, aby nie płacić już co miesiąc za kreator (0 zł/mies.), poprawić wszystkie błędy, przyspieszyć działanie na telefonach i ustawić ją pod wyszukiwarkę Google. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-026",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Chaiyo Masaż Tajski Ursynów",
+    "niche": "Студія тайського масажу",
+    "city": "Warszawa (Ursynów)",
+    "country": "Польща",
+    "platform": "Webflow",
+    "platform_type": "other_builder",
+    "is_ua_biz": false,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://www.masaztajskiursynow.pl/",
+    "whatsapp_primary": "https://wa.me/48573569234",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 573 569 234)",
+    "phone": "+48 573 569 234",
+    "phone_extra": "+48 667 991 966",
+    "rating": "4.8 ★ (68 відгуків Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://www.masaztajskiursynow.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48573569234"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/chaiyo.ursynow"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Нестиснуті важкі фото (2.8 МБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 2.8 МБ) — це помітно гальмує відкриття з телефону."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Немає опису сторінки для пошукової видачі; 13 із 34 фото не підписані для пошуку."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Webflow)",
+        "detail": "Сайт працює на платному конструкторі Webflow — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę masaztajskiursynow.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 2.8 MB) spowalniają otwieranie strony na telefonach;\n• są braki w ustawieniach pod Google (brakuje opisu strony w wynikach wyszukiwania).\n\nMogę przenieść stronę z płatnego kreatora na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-027",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Akcyza Warszawa",
+    "niche": "Розмитнення та реєстрація авто",
+    "city": "Warszawa",
+    "country": "Польща",
+    "platform": "Вебсайт (CMS / кастом)",
+    "platform_type": "other_cms",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://www.akcyzawarszawa.pl/",
+    "whatsapp_primary": "https://wa.me/48509274704",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 509 274 704)",
+    "phone": "+48 509 274 704",
+    "phone_extra": "",
+    "rating": "Оформлення авто у Варшаві",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://www.akcyzawarszawa.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48509274704"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/akcyzawarszawa.pl/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      },
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (958 КБ)",
+        "detail": "Код головної сторінки важить 958 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Дублюється головний заголовок (2 шт.); 5 із 6 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę akcyzawarszawa.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku;\n• strona jest mocno obciążona i wolniej ładuje się na telefonach.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-028",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Natadent",
+    "niche": "Стоматологічна клініка",
+    "city": "Warszawa / Wrocław",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://natadent.pl/",
+    "whatsapp_primary": "https://wa.me/48575558303",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 575 558 303)",
+    "phone": "+48 575 558 303",
+    "phone_extra": "+48 578 555 528",
+    "rating": "Стоматологія у 2 містах",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://natadent.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48575558303"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/natadent_stomatologia/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Нестиснуті важкі фото (541 КБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 541 КБ) — це помітно гальмує відкриття з телефону."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę natadent.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 541 KB) spowalniają otwieranie strony na telefonach.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-029",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Biuro Precyzja",
+    "niche": "Бухгалтерія та податки за кордоном",
+    "city": "Polska",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://www.biuroprecyzja.pl/",
+    "whatsapp_primary": "https://wa.me/48532884466",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 532 884 466)",
+    "phone": "+48 532 884 466",
+    "phone_extra": "",
+    "rating": "Бухгалтерське бюро",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://www.biuroprecyzja.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48532884466"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "54 із 86 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę biuroprecyzja.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku;\n• są braki w ustawieniach pod Google (większość zdjęć (54 z 86) nie ma opisów dla wyszukiwarki).\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-030",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "KJ Optima",
+    "niche": "Бухгалтерське бюро",
+    "city": "Polska",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": false,
+    "website": "https://kjoptima.pl/",
+    "whatsapp_primary": "https://wa.me/48605830763",
+    "whatsapp_label": "Мобільний номер PL (+48 605 830 763)",
+    "phone": "+48 605 830 763",
+    "phone_extra": "",
+    "rating": "Бухгалтерія для компаній",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://kjoptima.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48605830763"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; 8 із 11 фото не підписані для пошуку."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Tilda)",
+        "detail": "Сайт працює на платному конструкторі Tilda — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę kjoptima.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• są braki w ustawieniach pod Google (brakuje głównego nagłówka strony);\n• strona stoi na płatnym kreatorze (Tilda), co wiąże się ze stałym abonamentem i ograniczeniami szybkości.\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-031",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "LegalWin Warszawa",
+    "niche": "Карта побиту та легалізація",
+    "city": "Warszawa",
+    "country": "Польща",
+    "platform": "Вебсайт (CMS / кастом)",
+    "platform_type": "other_cms",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://legalwin.pl/pl",
+    "whatsapp_primary": "https://wa.me/48506550721",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 506 550 721)",
+    "phone": "+48 506 550 721",
+    "phone_extra": "",
+    "rating": "Імміграційні послуги у Варшаві",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://legalwin.pl/pl"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48506550721"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      },
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (842 КБ)",
+        "detail": "Код головної сторінки важить 842 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "6 із 7 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę legalwin.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku;\n• strona jest mocno obciążona i wolniej ładuje się na telefonach.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-032",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Nika Team Kraków",
+    "niche": "Школа плавання, тенісу та табори",
+    "city": "Kraków",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": false,
+    "website": "https://nikateam.org/",
+    "whatsapp_primary": "https://wa.me/48602628895",
+    "whatsapp_label": "Мобільний номер PL (+48 602 628 895)",
+    "phone": "+48 602 628 895",
+    "phone_extra": "+48 781 097 427",
+    "rating": "5.0 ★ (63 відгуки Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://nikateam.org/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48602628895"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; 9 із 9 фото не підписані для пошуку."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Tilda)",
+        "detail": "Сайт працює на платному конструкторі Tilda — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę nikateam.org i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• są braki w ustawieniach pod Google (brakuje głównego nagłówka strony);\n• strona stoi na płatnym kreatorze (Tilda), co wiąże się ze stałym abonamentem i ograniczeniami szybkości.\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-033",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "MTZ Trade",
+    "niche": "Продаж будівельної техніки",
+    "city": "Polska",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://mtztrade.pl/",
+    "whatsapp_primary": "https://wa.me/48601452483",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 601 452 483)",
+    "phone": "+48 601 452 483",
+    "phone_extra": "+48 500 059 496",
+    "rating": "Продаж техніки по Польщі",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://mtztrade.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48601452483"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę mtztrade.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-034",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Twój Lekarz w Warszawie",
+    "niche": "Медичний центр та стоматологія",
+    "city": "Warszawa",
+    "country": "Польща",
+    "platform": "Вебсайт (CMS / кастом)",
+    "platform_type": "other_cms",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://twojlekarz-wawa.pl/",
+    "whatsapp_primary": "https://wa.me/48600232284",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 600 232 284)",
+    "phone": "+48 600 232 284",
+    "phone_extra": "+48 500 863 535",
+    "rating": "4.8 ★ (4414 відгуків Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://twojlekarz-wawa.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48600232284"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/doctor.wawa/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Нестиснуті важкі фото (455 КБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 455 КБ) — це помітно гальмує відкриття з телефону."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę twojlekarz-wawa.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 455 KB) spowalniają otwieranie strony na telefonach.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-035",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Autokomis Kraków — Skup Aut 24/7",
+    "niche": "Автокоміс та викуп авто",
+    "city": "Kraków",
+    "country": "Польща",
+    "platform": "Tilda (піддомен .tilda.ws)",
+    "platform_type": "tilda_ws",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": false,
+    "website": "http://autokomiskrakow.tilda.ws/",
+    "whatsapp_primary": "https://wa.me/48576855189",
+    "whatsapp_label": "Мобільний номер PL (+48 576 855 189)",
+    "phone": "+48 576 855 189",
+    "phone_extra": "+48 664 254 605",
+    "rating": "Скуп авто 24/7 у Кракові",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "http://autokomiskrakow.tilda.ws/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48576855189"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/autokomiskrakow/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Піддомен .tilda.ws без HTTPS",
+        "detail": "Технічна адреса .tilda.ws замість власного домену, рекламний банер Tilda внизу, сайт відкривається без захищеного HTTPS."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę autokomiskrakow.tilda.ws i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona działa na subdomenie .tilda.ws i bez zabezpieczonego połączenia (kłódki w przeglądarce).\n\nMogę przenieść stronę na Państwa własną domenę tak, aby nie płacić już co miesiąc za kreator (0 zł/mies.), poprawić wszystkie błędy, przyspieszyć działanie na telefonach i ustawić ją pod wyszukiwarkę Google. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-036",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Mesobelle",
+    "niche": "Естетична косметологія",
+    "city": "Bydgoszcz",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "https://mesobelle.pl/",
+    "whatsapp_primary": "https://wa.me/48534456937",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 534 456 937)",
+    "phone": "+48 534 456 937",
+    "phone_extra": "+48 574 405 589",
+    "rating": "Косметологія у Бидгощі",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://mesobelle.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48534456937"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/mesobelle_kosmetologia/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Неперекладені англійські тексти у формі",
+        "detail": "У контактній формі залишились шаблонні англійські підказки (напр. «This field is required»)."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Відсутній головний заголовок для google; 5 із 10 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę mesobelle.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• w formularzu kontaktowym zostały nieprzetłumaczone komunikaty po angielsku;\n• są braki w ustawieniach pod Google (brakuje głównego nagłówka strony).\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-037",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Laser Tech Service",
+    "niche": "Сервіс та ремонт косметологічних лазерів",
+    "city": "Wrocław / Polska",
+    "country": "Польща",
+    "platform": "Вебсайт (CMS / кастом)",
+    "platform_type": "other_cms",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://lasertechservice.pl/",
+    "whatsapp_primary": "https://wa.me/48790402597",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 790 402 597)",
+    "phone": "+48 790 402 597",
+    "phone_extra": "+48 575 254 431",
+    "rating": "4.9 ★ (21 відгук Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://lasertechservice.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48790402597"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/lasertech.service/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę lasertechservice.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-038",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Przeprowadzka24",
+    "niche": "Переїзди та вантажоперевезення",
+    "city": "Warszawa",
+    "country": "Польща",
+    "platform": "Вебсайт (CMS / кастом)",
+    "platform_type": "other_cms",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://przeprowadzka-24.pl/",
+    "whatsapp_primary": "https://wa.me/48505847334",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 505 847 334)",
+    "phone": "+48 505 847 334",
+    "phone_extra": "",
+    "rating": "Переїзди по Варшаві та Польщі",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://przeprowadzka-24.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48505847334"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (434 КБ)",
+        "detail": "Код головної сторінки важить 434 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę przeprowadzka-24.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona jest mocno obciążona i wolniej ładuje się na telefonach.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-039",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Polski Na Tak",
+    "niche": "Курси польської мови",
+    "city": "Warszawa",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": false,
+    "website": "https://polskinatak.pl/",
+    "whatsapp_primary": "https://wa.me/48690957572",
+    "whatsapp_label": "Мобільний номер PL (+48 690 957 572)",
+    "phone": "+48 690 957 572",
+    "phone_extra": "",
+    "rating": "5.0 ★ (181 відгуків Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://polskinatak.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48690957572"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/polskinatak/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Перевантажена сторінка (1465 КБ)",
+        "detail": "Код головної сторінки важить 1465 КБ — сторінка відкривається повільніше на мобільному інтернеті."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "41 із 41 фото не підписані для пошуку."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Tilda)",
+        "detail": "Сайт працює на платному конструкторі Tilda — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę polskinatak.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• strona jest mocno obciążona i wolniej ładuje się na telefonach;\n• są braki w ustawieniach pod Google (większość zdjęć (41 z 41) nie ma opisów dla wyszukiwarki).\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-040",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "KARIROOM Studio",
+    "niche": "Фотостудія в оренду",
+    "city": "Gdańsk",
+    "country": "Польща",
+    "platform": "Tilda (власний домен)",
+    "platform_type": "custom_tilda",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": false,
+    "website": "https://kariroomstudio.pl/",
+    "whatsapp_primary": "https://wa.me/48732916812",
+    "whatsapp_label": "Мобільний номер PL (+48 732 916 812)",
+    "phone": "+48 732 916 812",
+    "phone_extra": "",
+    "rating": "4.7 ★ (189 відгуків Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://kariroomstudio.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48732916812"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/kariroom.dress/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Нестиснуті важкі фото (1.9 МБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 1.9 МБ) — це помітно гальмує відкриття з телефону."
+      },
+      {
+        "severity": "medium",
+        "title": "Щомісячна абонплата конструктора (Tilda)",
+        "detail": "Сайт працює на платному конструкторі Tilda — можна перенести на швидку сучасну платформу без щомісячної оплати (0 zł/міс)."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę kariroomstudio.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 1.9 MB) spowalniają otwieranie strony na telefonach;\n• strona stoi na płatnym kreatorze (Tilda), co wiąże się ze stałym abonamentem i ograniczeniami szybkości.\n\nMogę przenieść stronę z Tilda na lekkie, szybkie rozwiązanie bez comiesięcznych opłat za kreator (0 zł/mies.), naprawić te drobiazgi, poprawić widoczność w Google i opcjonalnie lekko odświeżyć wygląd. Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-041",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Legalizacja 24",
+    "niche": "Карта побиту та легалізація",
+    "city": "Wrocław",
+    "country": "Польща",
+    "platform": "Вебсайт (CMS / кастом)",
+    "platform_type": "other_cms",
+    "is_ua_biz": true,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://legalizacja-24.pl/",
+    "whatsapp_primary": "https://wa.me/48787451787",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 787 451 787)",
+    "phone": "+48 787 451 787",
+    "phone_extra": "",
+    "rating": "Легалізація у Вроцлаві",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://legalizacja-24.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48787451787"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/konstantyn_wroclaw"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę legalizacja-24.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-042",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Kancelaria Prawna Poźniak",
+    "niche": "Юридична канцелярія (PL/DE)",
+    "city": "Polska",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": true,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "https://kancelaria-pozniak.pl/",
+    "whatsapp_primary": "https://wa.me/48665246969",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 665 246 969)",
+    "phone": "+48 665 246 969",
+    "phone_extra": "",
+    "rating": "Юридичний супровід бізнесу",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://kancelaria-pozniak.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48665246969"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/kancelaria.pozniak/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "medium",
+        "title": "Можливості прискорення та SEO-оптимізації",
+        "detail": "Сторінка (214 КБ) має потенціал для прискорення на мобільних і кращої видимості в локальному пошуку Google."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę kancelaria-pozniak.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• można wyraźnie przyspieszyć działanie strony na telefonach i poprawić jej widoczność w Google.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-043",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Rowerowy Majster",
+    "niche": "Велосервіс",
+    "city": "Poznań",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": false,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://rowerowymajster.pl/",
+    "whatsapp_primary": "https://wa.me/48579078480",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 579 078 480)",
+    "phone": "+48 579 078 480",
+    "phone_extra": "",
+    "rating": "Веломайстерня у Познані",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://rowerowymajster.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48579078480"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/rowerowymajster.pl/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Неперекладені англійські тексти у формі",
+        "detail": "У контактній формі залишились шаблонні англійські підказки (напр. «This field is required»)."
+      },
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "8 із 17 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę rowerowymajster.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• w formularzu kontaktowym zostały nieprzetłumaczone komunikaty po angielsku;\n• są braki w ustawieniach pod Google (większość zdjęć (8 z 17) nie ma opisów dla wyszukiwarki).\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-044",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Honey Victory Hill's",
+    "niche": "Лазерна епіляція та косметологія",
+    "city": "Polska",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": false,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "https://honeyvictoryhills.pl/",
+    "whatsapp_primary": "https://wa.me/48451251714",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 451 251 714)",
+    "phone": "+48 451 251 714",
+    "phone_extra": "+48 451 255 982",
+    "rating": "Салон краси",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://honeyvictoryhills.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48451251714"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/honeyvictoryhillslodz/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "critical",
+        "title": "Нестиснуті важкі фото (4.5 МБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 4.5 МБ) — це помітно гальмує відкриття з телефону."
+      },
+      {
+        "severity": "high",
+        "title": "Прогалини в SEO для Google",
+        "detail": "Немає опису сторінки для пошукової видачі."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę honeyvictoryhills.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 4.5 MB) spowalniają otwieranie strony na telefonach;\n• są braki w ustawieniach pod Google (brakuje opisu strony w wynikach wyszukiwania).\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-045",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Masaż Ruczaj",
+    "niche": "Кабінет масажу",
+    "city": "Kraków (Ruczaj)",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": false,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "https://masaz-ruczaj.pl/",
+    "whatsapp_primary": "https://wa.me/48727525595",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 727 525 595)",
+    "phone": "+48 727 525 595",
+    "phone_extra": "",
+    "rating": "5.0 ★ (12 відгуків Google)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://masaz-ruczaj.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48727525595"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/masaz.ruczaj/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Нестиснуті важкі фото (893 КБ)",
+        "detail": "На головній сторінці завантажуються важкі зображення (до 893 КБ) — це помітно гальмує відкриття з телефону."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę masaz-ruczaj.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• ciężkie, nieskompresowane zdjęcia (do 893 KB) spowalniają otwieranie strony na telefonach.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-046",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "OG Cosmetology",
+    "niche": "Салон косметології",
+    "city": "Pruszków / Warszawa",
+    "country": "Польща",
+    "platform": "Вебсайт (CMS / кастом)",
+    "platform_type": "other_cms",
+    "is_ua_biz": false,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://www.ogcosmetology.pl/",
+    "whatsapp_primary": "https://wa.me/48794649444",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 794 649 444)",
+    "phone": "+48 794 649 444",
+    "phone_extra": "+48 666 606 299",
+    "rating": "5.0 ★ (530+ відгуків Booksy)",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://www.ogcosmetology.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48794649444"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/o.g.cosmetology/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "medium",
+        "title": "Можливості прискорення та SEO-оптимізації",
+        "detail": "Сторінка (78 КБ) має потенціал для прискорення на мобільних і кращої видимості в локальному пошуку Google."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę ogcosmetology.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• można wyraźnie przyspieszyć działanie strony na telefonach i poprawić jej widoczność w Google.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-047",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "PF Service Kraków",
+    "niche": "Автосервіс та діагностика",
+    "city": "Kraków",
+    "country": "Польща",
+    "platform": "Вебсайт (CMS / кастом)",
+    "platform_type": "other_cms",
+    "is_ua_biz": false,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://pfservice.pl/",
+    "whatsapp_primary": "https://wa.me/48533984708",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 533 984 708)",
+    "phone": "+48 533 984 708",
+    "phone_extra": "",
+    "rating": "Автосервіс у Кракові",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://pfservice.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48533984708"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/pfserwis/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "high",
+        "title": "Змішані мови на польській сторінці",
+        "detail": "На польськомовній сторінці трапляються неперекладені фрагменти кирилицею, що псує враження у місцевих клієнтів."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę pfservice.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• na polskiej wersji strony zostały nieprzetłumaczone fragmenty w innym języku.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-048",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Przeprowadzki i Wywóz",
+    "niche": "Переїзди та вивіз меблів",
+    "city": "Warszawa / Legionowo",
+    "country": "Польща",
+    "platform": "Вебсайт (CMS / кастом)",
+    "platform_type": "other_cms",
+    "is_ua_biz": false,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://przeprowadzkiwywoz.pl/",
+    "whatsapp_primary": "https://wa.me/48512493130",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 512 493 130)",
+    "phone": "+48 512 493 130",
+    "phone_extra": "",
+    "rating": "Переїзди по всій Польщі",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://przeprowadzkiwywoz.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48512493130"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "medium",
+        "title": "Можливості прискорення та SEO-оптимізації",
+        "detail": "Сторінка (193 КБ) має потенціал для прискорення на мобільних і кращої видимості в локальному пошуку Google."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę przeprowadzkiwywoz.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• można wyraźnie przyspieszyć działanie strony na telefonach i poprawić jej widoczność w Google.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-049",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Trener Gołąb",
+    "niche": "Персональний тренер",
+    "city": "Wrocław",
+    "country": "Польща",
+    "platform": "Вебсайт (CMS / кастом)",
+    "platform_type": "other_cms",
+    "is_ua_biz": false,
+    "has_direct_wa": true,
+    "has_wa_mention": true,
+    "website": "https://www.trenergolab.pl/",
+    "whatsapp_primary": "https://wa.me/48606889848",
+    "whatsapp_label": "Прямий WhatsApp на сайті (+48 606 889 848)",
+    "phone": "+48 606 889 848",
+    "phone_extra": "",
+    "rating": "Персональні тренування",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://www.trenergolab.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48606889848"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/trener_golab/"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "medium",
+        "title": "Можливості прискорення та SEO-оптимізації",
+        "detail": "Сторінка (150 КБ) має потенціал для прискорення на мобільних і кращої видимості в локальному пошуку Google."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę trenergolab.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• można wyraźnie przyspieszyć działanie strony na telefonach i poprawić jej widoczność w Google.\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  },
+  {
+    "id": "pl-050",
+    "kind": "poland",
+    "batch": "poland",
+    "name": "Mr Przeprowadzka",
+    "niche": "Переїзди 24/7",
+    "city": "Poznań / Polska",
+    "country": "Польща",
+    "platform": "WordPress",
+    "platform_type": "wordpress",
+    "is_ua_biz": false,
+    "has_direct_wa": false,
+    "has_wa_mention": true,
+    "website": "https://www.mrprzeprowadzka.pl/",
+    "whatsapp_primary": "https://wa.me/48605440464",
+    "whatsapp_label": "WhatsApp вказано на сайті (+48 605 440 464)",
+    "phone": "+48 605 440 464",
+    "phone_extra": "",
+    "rating": "Переїзди по всій Польщі",
+    "sources": [
+      {
+        "label": "Сайт",
+        "url": "https://www.mrprzeprowadzka.pl/"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/48605440464"
+      }
+    ],
+    "bugs": [
+      {
+        "severity": "medium",
+        "title": "Прогалини в SEO для Google",
+        "detail": "8 із 20 фото не підписані для пошуку."
+      }
+    ],
+    "message": "Dzień dobry! Wszystkiego dobrego w 2027 roku 🙌\n\nNazywam się Ołeksandr, jestem programistą i projektantem stron internetowych z Ukrainy. Odwiedziłem stronę mrprzeprowadzka.pl i zauważyłem kilka drobnych rzeczy, które warto poprawić:\n• są braki w ustawieniach pod Google (większość zdjęć (8 z 20) nie ma opisów dla wyszukiwarki).\n\nMogę naprawić te błędy, mocno przyspieszyć ładowanie na telefonach i poprawić widoczność strony w Google (lub przygotować jej odświeżoną, lekką wersję bez zbędnych opłat za utrzymanie). Dzięki temu, że pracuję bezpośrednio (bez kosztów agencji), oferuję bardzo korzystną cenę i szybką realizację.\n\nCzy temat usprawnienia strony jest u Państwa aktualny? Chętnie podeślę krótką wycenę."
+  }
+]
